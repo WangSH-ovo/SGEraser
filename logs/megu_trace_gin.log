@@ -1,0 +1,215 @@
+nohup: ignoring input
+2026-01-27 14:55:42.424: my pid: 396704
+2026-01-27 14:55:42.425: {'Budget': 0.1,
+ 'GIF_exp': 'unlearning',
+ 'GIF_method': 'GIF',
+ 'GNN_layer': 3,
+ 'GPR': False,
+ 'GST_delta': 0.0001,
+ 'GUIDE_methods': 'SR',
+ 'GUIDE_repair_methods': 'MixUp',
+ 'J': 5,
+ 'L': 3,
+ 'M': 0.25,
+ 'Q': 4,
+ 'RW': 20,
+ 'XdegNorm': False,
+ 'Y_binary': '0',
+ 'add_self_loops': True,
+ 'aggregator': 'optimal',
+ 'alpha': 0.5,
+ 'alpha1': 0.8,
+ 'alpha2': 0.5,
+ 'analysis_path': 'analysis',
+ 'approx': 'cg',
+ 'axis_num': 1,
+ 'balance_train': False,
+ 'base_model': 'GIN',
+ 'batch_size': 64,
+ 'c': 0.5,
+ 'c1': 1.0,
+ 'cal_mem': False,
+ 'checkpoint_dir': './data/GNNDelete/checkpoint_node',
+ 'compare_gnorm': False,
+ 'compare_guo': False,
+ 'compare_retrain': False,
+ 'cuda': 2,
+ 'damp': 0.0,
+ 'damping': 0.0,
+ 'dataset': 'null',
+ 'dataset_name': 'trace',
+ 'decay': 0.1,
+ 'del_only': False,
+ 'del_path_suffix': 'unlearning_data/',
+ 'del_postfix': '',
+ 'delta': 0.0001,
+ 'depth': 300,
+ 'df': 'out',
+ 'df_idx': 'none',
+ 'df_size': 0.5,
+ 'disp': 5,
+ 'display_step': 10,
+ 'downstream_task': 'node',
+ 'dropout_times': 2,
+ 'early_stop': True,
+ 'edge_idx_start': 0,
+ 'emb_dim': 32,
+ 'eps': 1.0,
+ 'eval_on_cpu': False,
+ 'exp': 'sequence',
+ 'featNorm': False,
+ 'feature': False,
+ 'feature_update': True,
+ 'file_name': 'unlearning_results',
+ 'fix_random_seed': False,
+ 'folds': 10,
+ 'gamma_2': 1.0,
+ 'gaussian_mean': 0.0,
+ 'gaussian_std': 0.0,
+ 'hidden': [],
+ 'hidden_dim': 64,
+ 'hop_neighbors': 20,
+ 'in_dim': 128,
+ 'is_balanced': False,
+ 'is_constrained': True,
+ 'is_gen_embedding': True,
+ 'is_partition': True,
+ 'is_prune': False,
+ 'is_split': True,
+ 'is_train_target_model': True,
+ 'is_transductive': True,
+ 'is_use_test_batch': False,
+ 'is_use_train_batch': False,
+ 'iteration': 100,
+ 'kappa': 0.01,
+ 'l': 0.25,
+ 'l2': 1e-05,
+ 'lam': 0.01,
+ 'lambda': 1.0,
+ 'lambda_edge_unlearn': 1.0,
+ 'loss_fct': 'mse_mean',
+ 'loss_type': 'both_layerwise',
+ 'lr': 0.005,
+ 'max_degree': False,
+ 'neg_sample_random': 'non_connected',
+ 'no_retrain': True,
+ 'noise_mode': 'data',
+ 'noise_ratio': 0.1,
+ 'num_batch_removes': 5,
+ 'num_epochs': 100,
+ 'num_opt_samples': 1000,
+ 'num_removes': 10,
+ 'num_runs': 1,
+ 'num_shards': 10,
+ 'num_threads': 1,
+ 'num_unlearned_nodes': 270,
+ 'opt_decay': 0.0001,
+ 'opt_lr': 0.001,
+ 'opt_num_epochs': 20,
+ 'optimizer': 'Adam',
+ 'optuna': False,
+ 'out_dim': 64,
+ 'para1': 2.5,
+ 'para2': 0.01,
+ 'para3': 250,
+ 'para4': 0.1,
+ 'para5': 10,
+ 'parallel_unlearning': 1,
+ 'parameter_task': 'normal',
+ 'partition_method': 'lpa_base',
+ 'path': './data/ScaleGUN',
+ 'patience': 5,
+ 'poison': True,
+ 'ppr': False,
+ 'process': '',
+ 'prop_algo': 'MC',
+ 'prop_step': 3,
+ 'proportion_unlearned_edges': 0.1,
+ 'proportion_unlearned_edges_num': 0.0001,
+ 'proportion_unlearned_nodes': 0.1,
+ 'r': 0.5,
+ 'random_seed': 2024,
+ 'ratio_deleted_edges': 0,
+ 'regen_model': True,
+ 'removal_mode': 'node',
+ 'remove_guo': False,
+ 'repartition': False,
+ 'require_linear_span': True,
+ 'result_dir': './result/CGU',
+ 'retrain': False,
+ 'rm_disp_step': 1,
+ 'rmax': 0.0,
+ 'root_path': './',
+ 'scale': 1000000000,
+ 'shard_size_delta': 0.005,
+ 'sparsity_ratio': 0.1,
+ 'std': 0.01,
+ 'terminate_delta': 0,
+ 'test_batch': 5,
+ 'test_batch_size': 64,
+ 'test_freq': 10,
+ 'test_ratio': 0.2,
+ 'train_batch': 10,
+ 'train_mode': 'ovr',
+ 'train_ratio': 0.8,
+ 'train_sep': False,
+ 'trials': 3,
+ 'unlearn_feature_partial_ratio': 0.5,
+ 'unlearn_lr': 0.01,
+ 'unlearn_ratio': 0.1,
+ 'unlearn_task': 'node',
+ 'unlearn_trainer': 'BaseTrainer',
+ 'unlearning_epochs': 50,
+ 'unlearning_methods': 'MEGU',
+ 'unlearning_model': 'gnndelete_nodeemb',
+ 'use_adapt_gcs': False,
+ 'use_batch': False,
+ 'use_cross_entropy': False,
+ 'use_test_neighbors': True,
+ 'val_ratio': 0,
+ 'verbose': False,
+ 'wd': 0.0005,
+ 'weight_mode': 'test',
+ 'write': True,
+ 'x_iters': 3,
+ 'y_iters': 3}
+2026-01-27 14:55:43.019: Model Summary:
+2026-01-27 14:55:43.019: Total Parameters: 24,770
+2026-01-27 14:55:43.019: Trainable Parameters: 24,770
+2026-01-27 14:55:43.019: Model Architecture:
+GINNet(
+  (convs): ModuleList(
+    (0): GINConv(nn=Linear(in_features=384, out_features=64, bias=True))
+    (1): GINConv(nn=Linear(in_features=64, out_features=2, bias=True))
+  )
+)
+2026-01-27 14:55:43.019: Layer: convs.0.nn.weight | Size: torch.Size([64, 384]) | Requires Grad: True
+2026-01-27 14:55:43.019: Layer: convs.0.nn.bias | Size: torch.Size([64]) | Requires Grad: True
+2026-01-27 14:55:43.019: Layer: convs.1.nn.weight | Size: torch.Size([2, 64]) | Requires Grad: True
+2026-01-27 14:55:43.019: Layer: convs.1.nn.bias | Size: torch.Size([2]) | Requires Grad: True
+2026-01-27 14:55:43.019: Model is in training mode: True
+2026-01-27 14:55:43.019: Model is on device: cuda:2
+2026-01-27 14:55:43.502: training target models, run 0
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   1%|          | 1/100 [00:00<01:01,  1.61epoch/s]2026-01-27 14:55:44.662: Epoch: 010 | F1 Score: 0.6750 | Loss: 36.5541
+BaseTraining:  10%|█         | 10/100 [00:01<00:07, 11.73epoch/s]2026-01-27 14:55:44.943: Epoch: 020 | F1 Score: 0.7029 | Loss: 23.4878
+BaseTraining:  20%|██        | 20/100 [00:01<00:04, 19.53epoch/s]2026-01-27 14:55:45.216: Epoch: 030 | F1 Score: 0.6931 | Loss: 17.5762
+BaseTraining:  30%|███       | 30/100 [00:01<00:02, 24.87epoch/s]2026-01-27 14:55:45.470: Epoch: 040 | F1 Score: 0.2989 | Loss: 4.2988
+BaseTraining:  40%|████      | 40/100 [00:01<00:02, 28.68epoch/s]2026-01-27 14:55:45.771: Epoch: 050 | F1 Score: 0.7036 | Loss: 6.1278
+BaseTraining:  50%|█████     | 50/100 [00:02<00:01, 30.41epoch/s]2026-01-27 14:55:46.062: Epoch: 060 | F1 Score: 0.6963 | Loss: 1.4957
+BaseTraining:  60%|██████    | 60/100 [00:02<00:01, 31.86epoch/s]2026-01-27 14:55:46.322: Epoch: 070 | F1 Score: 0.7038 | Loss: 0.6721
+BaseTraining:  70%|███████   | 70/100 [00:02<00:00, 33.54epoch/s]2026-01-27 14:55:46.594: Epoch: 080 | F1 Score: 0.6955 | Loss: 0.6460
+BaseTraining:  80%|████████  | 80/100 [00:02<00:00, 34.48epoch/s]2026-01-27 14:55:46.887: Epoch: 090 | F1 Score: 0.6957 | Loss: 0.6560
+BaseTraining:  90%|█████████ | 90/100 [00:03<00:00, 34.61epoch/s]2026-01-27 14:55:47.201: Epoch: 100 | F1 Score: 0.6988 | Loss: 0.6517
+BaseTraining: 100%|██████████| 100/100 [00:03<00:00, 33.48epoch/s]BaseTraining: 100%|██████████| 100/100 [00:03<00:00, 28.05epoch/s]2026-01-27 14:55:47.214: Average training time per epoch: 0.0102s
+
+Unlearning:   0%|          | 0/50 [00:00<?, ?it/s]Unlearning:   2%|▏         | 1/50 [00:00<00:14,  3.43it/s]Unlearning:   4%|▍         | 2/50 [00:00<00:13,  3.68it/s]Unlearning:   6%|▌         | 3/50 [00:00<00:12,  3.71it/s]Unlearning:   8%|▊         | 4/50 [00:01<00:13,  3.32it/s]Unlearning:  10%|█         | 5/50 [00:01<00:13,  3.25it/s]Unlearning:  12%|█▏        | 6/50 [00:01<00:13,  3.29it/s]Unlearning:  14%|█▍        | 7/50 [00:02<00:13,  3.26it/s]Unlearning:  16%|█▌        | 8/50 [00:02<00:13,  3.01it/s]Unlearning:  18%|█▊        | 9/50 [00:02<00:13,  2.99it/s]Unlearning:  20%|██        | 10/50 [00:03<00:13,  2.99it/s]Unlearning:  22%|██▏       | 11/50 [00:03<00:12,  3.03it/s]Unlearning:  24%|██▍       | 12/50 [00:03<00:12,  2.96it/s]Unlearning:  26%|██▌       | 13/50 [00:04<00:12,  2.86it/s]Unlearning:  28%|██▊       | 14/50 [00:04<00:11,  3.10it/s]Unlearning:  30%|███       | 15/50 [00:04<00:11,  3.02it/s]Unlearning:  32%|███▏      | 16/50 [00:05<00:11,  3.06it/s]Unlearning:  34%|███▍      | 17/50 [00:05<00:10,  3.17it/s]Unlearning:  36%|███▌      | 18/50 [00:05<00:09,  3.26it/s]Unlearning:  38%|███▊      | 19/50 [00:05<00:09,  3.35it/s]Unlearning:  40%|████      | 20/50 [00:06<00:09,  3.02it/s]Unlearning:  42%|████▏     | 21/50 [00:06<00:09,  2.91it/s]Unlearning:  44%|████▍     | 22/50 [00:07<00:09,  2.95it/s]Unlearning:  46%|████▌     | 23/50 [00:07<00:09,  2.76it/s]Unlearning:  48%|████▊     | 24/50 [00:07<00:09,  2.67it/s]Unlearning:  50%|█████     | 25/50 [00:08<00:08,  2.87it/s]Unlearning:  52%|█████▏    | 26/50 [00:08<00:08,  2.97it/s]Unlearning:  54%|█████▍    | 27/50 [00:08<00:07,  2.94it/s]Unlearning:  56%|█████▌    | 28/50 [00:09<00:07,  2.89it/s]Unlearning:  58%|█████▊    | 29/50 [00:09<00:06,  3.08it/s]Unlearning:  60%|██████    | 30/50 [00:09<00:06,  3.00it/s]Unlearning:  62%|██████▏   | 31/50 [00:10<00:06,  2.95it/s]Unlearning:  64%|██████▍   | 32/50 [00:10<00:05,  3.04it/s]Unlearning:  66%|██████▌   | 33/50 [00:10<00:05,  3.00it/s]Unlearning:  68%|██████▊   | 34/50 [00:11<00:05,  3.06it/s]Unlearning:  70%|███████   | 35/50 [00:11<00:05,  2.91it/s]Unlearning:  72%|███████▏  | 36/50 [00:11<00:05,  2.77it/s]Unlearning:  74%|███████▍  | 37/50 [00:12<00:04,  2.69it/s]Unlearning:  76%|███████▌  | 38/50 [00:12<00:04,  2.65it/s]Unlearning:  78%|███████▊  | 39/50 [00:13<00:04,  2.63it/s]Unlearning:  80%|████████  | 40/50 [00:13<00:03,  2.71it/s]Unlearning:  82%|████████▏ | 41/50 [00:13<00:03,  2.67it/s]Unlearning:  84%|████████▍ | 42/50 [00:14<00:03,  2.59it/s]Unlearning:  86%|████████▌ | 43/50 [00:14<00:02,  2.53it/s]Unlearning:  88%|████████▊ | 44/50 [00:15<00:02,  2.44it/s]Unlearning:  90%|█████████ | 45/50 [00:15<00:02,  2.30it/s]Unlearning:  92%|█████████▏| 46/50 [00:16<00:01,  2.32it/s]Unlearning:  94%|█████████▍| 47/50 [00:16<00:01,  2.28it/s]Unlearning:  96%|█████████▌| 48/50 [00:16<00:00,  2.18it/s]Unlearning:  98%|█████████▊| 49/50 [00:17<00:00,  2.21it/s]Unlearning: 100%|██████████| 50/50 [00:17<00:00,  2.30it/s]Unlearning: 100%|██████████| 50/50 [00:17<00:00,  2.80it/s]2026-01-27 14:56:13.033: Unlearning time: 17.8383, Test F1: 0.4736
+2026-01-27 14:56:13.034: [34mPerformance Metrics:
+ - Forgetting Rate: -0.3222 ± 0.0000
+ - Before Unlearn F1 Score: 0.6988 ± 0.0000
+ - Poison F1 Score: 0.0000 ± 0.0000
+ - Unlearn F1 Score: 0.4736 ± 0.0000
+ - Average AUC Score: 0.0000 ± 0.0000
+ - Average Training Time: 3.7395 ± 0.0000
+ - Average Sampling Time: 0.0000 ± 0.0000 seconds
+ - Average Unlearning Time: 17.8383 ± 0.0000 seconds[0m
+

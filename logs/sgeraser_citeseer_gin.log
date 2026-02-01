@@ -1,0 +1,594 @@
+nohup: ignoring input
+2026-01-27 02:34:18.016: my pid: 3911680
+2026-01-27 02:34:18.018: {'Budget': 0.1,
+ 'GIF_exp': 'unlearning',
+ 'GIF_method': 'GIF',
+ 'GNN_layer': 3,
+ 'GPR': False,
+ 'GST_delta': 0.0001,
+ 'GUIDE_methods': 'SR',
+ 'GUIDE_repair_methods': 'MixUp',
+ 'J': 5,
+ 'L': 3,
+ 'M': 0.25,
+ 'Q': 4,
+ 'RW': 20,
+ 'XdegNorm': False,
+ 'Y_binary': '0',
+ 'add_self_loops': True,
+ 'aggregator': 'optimal',
+ 'alpha': 0.5,
+ 'alpha1': 0.8,
+ 'alpha2': 0.5,
+ 'analysis_path': 'analysis',
+ 'approx': 'cg',
+ 'axis_num': 1,
+ 'balance_train': False,
+ 'base_model': 'GIN',
+ 'batch_size': 64,
+ 'c': 0.5,
+ 'c1': 1.0,
+ 'cal_mem': False,
+ 'checkpoint_dir': './data/GNNDelete/checkpoint_node',
+ 'compare_gnorm': False,
+ 'compare_guo': False,
+ 'compare_retrain': False,
+ 'cuda': 1,
+ 'damp': 0.0,
+ 'damping': 0.0,
+ 'dataset': 'null',
+ 'dataset_name': 'citeseer',
+ 'decay': 0.1,
+ 'del_only': False,
+ 'del_path_suffix': 'unlearning_data/',
+ 'del_postfix': '',
+ 'delta': 0.0001,
+ 'depth': 300,
+ 'df': 'out',
+ 'df_idx': 'none',
+ 'df_size': 0.5,
+ 'disp': 5,
+ 'display_step': 10,
+ 'downstream_task': 'node',
+ 'dropout_times': 2,
+ 'early_stop': True,
+ 'edge_idx_start': 0,
+ 'emb_dim': 32,
+ 'eps': 1.0,
+ 'eval_on_cpu': False,
+ 'exp': 'sequence',
+ 'featNorm': False,
+ 'feature': False,
+ 'feature_update': True,
+ 'file_name': 'unlearning_results',
+ 'fix_random_seed': False,
+ 'folds': 10,
+ 'gamma_2': 1.0,
+ 'gaussian_mean': 0.0,
+ 'gaussian_std': 0.0,
+ 'hidden': [],
+ 'hidden_dim': 64,
+ 'hop_neighbors': 20,
+ 'in_dim': 128,
+ 'is_balanced': False,
+ 'is_constrained': True,
+ 'is_gen_embedding': True,
+ 'is_partition': True,
+ 'is_prune': False,
+ 'is_split': True,
+ 'is_train_target_model': True,
+ 'is_transductive': True,
+ 'is_use_test_batch': False,
+ 'is_use_train_batch': False,
+ 'iteration': 100,
+ 'kappa': 0.01,
+ 'l': 0.25,
+ 'l2': 1e-05,
+ 'lam': 0.01,
+ 'lambda': 1.0,
+ 'lambda_edge_unlearn': 1.0,
+ 'loss_fct': 'mse_mean',
+ 'loss_type': 'both_layerwise',
+ 'lr': 0.005,
+ 'max_degree': False,
+ 'neg_sample_random': 'non_connected',
+ 'no_retrain': True,
+ 'noise_mode': 'data',
+ 'noise_ratio': 0.1,
+ 'num_batch_removes': 5,
+ 'num_epochs': 100,
+ 'num_opt_samples': 1000,
+ 'num_removes': 10,
+ 'num_runs': 1,
+ 'num_shards': 10,
+ 'num_threads': 1,
+ 'num_unlearned_nodes': 270,
+ 'opt_decay': 0.0001,
+ 'opt_lr': 0.001,
+ 'opt_num_epochs': 20,
+ 'optimizer': 'Adam',
+ 'optuna': False,
+ 'out_dim': 64,
+ 'para1': 2.5,
+ 'para2': 0.01,
+ 'para3': 250,
+ 'para4': 0.1,
+ 'para5': 10,
+ 'parallel_unlearning': 1,
+ 'parameter_task': 'normal',
+ 'partition_method': 'lpa_base',
+ 'path': './data/ScaleGUN',
+ 'patience': 5,
+ 'poison': True,
+ 'ppr': False,
+ 'process': '',
+ 'prop_algo': 'MC',
+ 'prop_step': 3,
+ 'proportion_unlearned_edges': 0.1,
+ 'proportion_unlearned_edges_num': 0.0001,
+ 'proportion_unlearned_nodes': 0.1,
+ 'r': 0.5,
+ 'random_seed': 2024,
+ 'ratio_deleted_edges': 0,
+ 'regen_model': True,
+ 'removal_mode': 'node',
+ 'remove_guo': False,
+ 'repartition': False,
+ 'require_linear_span': True,
+ 'result_dir': './result/CGU',
+ 'retrain': False,
+ 'rm_disp_step': 1,
+ 'rmax': 0.0,
+ 'root_path': './',
+ 'scale': 1000000000,
+ 'shard_size_delta': 0.005,
+ 'sparsity_ratio': 0.1,
+ 'std': 0.01,
+ 'terminate_delta': 0,
+ 'test_batch': 5,
+ 'test_batch_size': 64,
+ 'test_freq': 10,
+ 'test_ratio': 0.2,
+ 'train_batch': 10,
+ 'train_mode': 'ovr',
+ 'train_ratio': 0.8,
+ 'train_sep': False,
+ 'trials': 3,
+ 'unlearn_feature_partial_ratio': 0.5,
+ 'unlearn_lr': 0.01,
+ 'unlearn_ratio': 0.1,
+ 'unlearn_task': 'node',
+ 'unlearn_trainer': 'BaseTrainer',
+ 'unlearning_epochs': 50,
+ 'unlearning_methods': 'SGEraser',
+ 'unlearning_model': 'gnndelete_nodeemb',
+ 'use_adapt_gcs': False,
+ 'use_batch': False,
+ 'use_cross_entropy': False,
+ 'use_test_neighbors': True,
+ 'val_ratio': 0,
+ 'verbose': False,
+ 'wd': 0.0005,
+ 'weight_mode': 'test',
+ 'write': True,
+ 'x_iters': 3,
+ 'y_iters': 3}
+2026-01-27 02:34:18.628: Data already saved! ./data/processed/transductive/citeseer0.8_0_0.2.pkl
+2026-01-27 02:34:18.629: load_saved_data ./data/processed/transductive/citeseer0.8_0_0.2.pkl
+2026-01-27 02:34:18.693: load_saved_data ./data/processed/transductive/citeseer0.8_0_0.2dataset.pkl
+2026-01-27 02:34:19.104: Model Summary:
+2026-01-27 02:34:19.105: Total Parameters: 237,446
+2026-01-27 02:34:19.105: Trainable Parameters: 237,446
+2026-01-27 02:34:19.105: Model Architecture:
+GINNet(
+  (convs): ModuleList(
+    (0): GINConv(nn=Linear(in_features=3703, out_features=64, bias=True))
+    (1): GINConv(nn=Linear(in_features=64, out_features=6, bias=True))
+  )
+)
+2026-01-27 02:34:19.105: Layer: convs.0.nn.weight | Size: torch.Size([64, 3703]) | Requires Grad: True
+2026-01-27 02:34:19.105: Layer: convs.0.nn.bias | Size: torch.Size([64]) | Requires Grad: True
+2026-01-27 02:34:19.106: Layer: convs.1.nn.weight | Size: torch.Size([6, 64]) | Requires Grad: True
+2026-01-27 02:34:19.106: Layer: convs.1.nn.bias | Size: torch.Size([6]) | Requires Grad: True
+2026-01-27 02:34:19.106: Model is in training mode: True
+2026-01-27 02:34:19.106: Model is on device: cuda:1
+2026-01-27 02:34:19.178: After edge deletion. train graph  #.Nodes: 2661.000000, #.Edges: 2864.000000
+2026-01-27 02:34:19.179: After edge deletion. train data  #.Nodes: 3327.000000, #.Edges: 9104.000000
+2026-01-27 02:34:19.179: save_train_data ./data/SGEraser/processed/citeseer/train_data
+2026-01-27 02:34:19.401: graph partitioning
+2026-01-27 02:34:19.423: Partition cost 0.021564245223999023 seconds.
+2026-01-27 02:34:19.423: save_community_data ./data/SGEraser/processed/citeseer/community_lpa_base_10_0
+2026-01-27 02:34:19.424: <unlearning.unlearning_methods.SGEraser.partition.GraphPartition object at 0x7ff92730c940>
+2026-01-27 02:34:21.533: load_shard_data ./data/SGEraser/processed/citeseer/shard_data_lpa_base_10_0.005_0
+2026-01-27 02:34:22.008: load_saved_data ./data/SGEraser/processed/citeseer/train_data
+2026-01-27 02:34:22.148: {0: Data(x=[921, 3703], edge_index=[2, 1592], y=[921], train_mask=[921], test_mask=[921]), 1: Data(x=[921, 3703], edge_index=[2, 1152], y=[921], train_mask=[921], test_mask=[921]), 2: Data(x=[939, 3703], edge_index=[2, 852], y=[939], train_mask=[939], test_mask=[939]), 3: Data(x=[974, 3703], edge_index=[2, 1574], y=[974], train_mask=[974], test_mask=[974]), 4: Data(x=[933, 3703], edge_index=[2, 1252], y=[933], train_mask=[933], test_mask=[933]), 5: Data(x=[927, 3703], edge_index=[2, 876], y=[927], train_mask=[927], test_mask=[927]), 6: Data(x=[921, 3703], edge_index=[2, 1344], y=[921], train_mask=[921], test_mask=[921]), 7: Data(x=[930, 3703], edge_index=[2, 818], y=[930], train_mask=[930], test_mask=[930]), 8: Data(x=[923, 3703], edge_index=[2, 1002], y=[923], train_mask=[923], test_mask=[923]), 9: Data(x=[932, 3703], edge_index=[2, 946], y=[932], train_mask=[932], test_mask=[932])}
+2026-01-27 02:34:22.155: training target models
+2026-01-27 02:34:22.156: training target models, run 0, shard 0
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   1%|          | 1/100 [00:00<01:19,  1.24epoch/s]2026-01-27 02:34:23.070: Epoch: 010 | F1 Score: 0.2237 | Loss: 0.9024
+BaseTraining:  12%|█▏        | 12/100 [00:00<00:05, 17.50epoch/s]2026-01-27 02:34:23.109: Epoch: 020 | F1 Score: 0.2402 | Loss: 0.7030
+2026-01-27 02:34:23.131: Epoch: 030 | F1 Score: 0.2703 | Loss: 0.5546
+2026-01-27 02:34:23.158: Epoch: 040 | F1 Score: 0.2763 | Loss: 0.4501
+2026-01-27 02:34:23.185: Epoch: 050 | F1 Score: 0.2793 | Loss: 0.3909
+BaseTraining:  51%|█████     | 51/100 [00:01<00:00, 82.82epoch/s]2026-01-27 02:34:23.208: Epoch: 060 | F1 Score: 0.2913 | Loss: 0.3523
+2026-01-27 02:34:23.245: Epoch: 070 | F1 Score: 0.2808 | Loss: 0.3073
+BaseTraining:  77%|███████▋  | 77/100 [00:01<00:00, 118.22epoch/s]2026-01-27 02:34:23.334: Epoch: 080 | F1 Score: 0.2808 | Loss: 0.3101
+2026-01-27 02:34:23.398: Epoch: 090 | F1 Score: 0.2898 | Loss: 0.2433
+2026-01-27 02:34:23.467: Epoch: 100 | F1 Score: 0.2988 | Loss: 0.2334
+BaseTraining: 100%|██████████| 100/100 [00:01<00:00, 121.45epoch/s]BaseTraining: 100%|██████████| 100/100 [00:01<00:00, 77.32epoch/s] 2026-01-27 02:34:23.468: Average training time per epoch: 0.0124s
+2026-01-27 02:34:23.469: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_0_0
+2026-01-27 02:34:23.503: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_0_0
+2026-01-27 02:34:23.503: training target models, run 0, shard 1
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:23.559: Epoch: 010 | F1 Score: 0.2763 | Loss: 0.6747
+2026-01-27 02:34:23.589: Epoch: 020 | F1 Score: 0.3123 | Loss: 0.4795
+2026-01-27 02:34:23.617: Epoch: 030 | F1 Score: 0.3153 | Loss: 0.3144
+BaseTraining:  33%|███▎      | 33/100 [00:00<00:00, 329.01epoch/s]2026-01-27 02:34:23.643: Epoch: 040 | F1 Score: 0.3258 | Loss: 0.2798
+2026-01-27 02:34:23.663: Epoch: 050 | F1 Score: 0.3393 | Loss: 0.2322
+2026-01-27 02:34:23.685: Epoch: 060 | F1 Score: 0.3483 | Loss: 0.1860
+2026-01-27 02:34:23.712: Epoch: 070 | F1 Score: 0.3604 | Loss: 0.1595
+BaseTraining:  70%|███████   | 70/100 [00:00<00:00, 346.59epoch/s]2026-01-27 02:34:23.756: Epoch: 080 | F1 Score: 0.3694 | Loss: 0.1433
+2026-01-27 02:34:23.784: Epoch: 090 | F1 Score: 0.3784 | Loss: 0.1214
+2026-01-27 02:34:23.820: Epoch: 100 | F1 Score: 0.3889 | Loss: 0.1115
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 335.28epoch/s]2026-01-27 02:34:23.821: Average training time per epoch: 0.0025s
+2026-01-27 02:34:23.821: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_1_0
+2026-01-27 02:34:23.826: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_1_0
+2026-01-27 02:34:23.826: training target models, run 0, shard 2
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:23.878: Epoch: 010 | F1 Score: 0.3634 | Loss: 1.1862
+2026-01-27 02:34:23.899: Epoch: 020 | F1 Score: 0.4970 | Loss: 0.8001
+2026-01-27 02:34:23.926: Epoch: 030 | F1 Score: 0.5270 | Loss: 0.5939
+BaseTraining:  38%|███▊      | 38/100 [00:00<00:00, 358.88epoch/s]2026-01-27 02:34:23.953: Epoch: 040 | F1 Score: 0.5435 | Loss: 0.4408
+2026-01-27 02:34:23.982: Epoch: 050 | F1 Score: 0.5405 | Loss: 0.3533
+2026-01-27 02:34:24.033: Epoch: 060 | F1 Score: 0.5450 | Loss: 0.3046
+2026-01-27 02:34:24.064: Epoch: 070 | F1 Score: 0.5435 | Loss: 0.2853
+BaseTraining:  74%|███████▍  | 74/100 [00:00<00:00, 304.52epoch/s]2026-01-27 02:34:24.095: Epoch: 080 | F1 Score: 0.5511 | Loss: 0.2725
+2026-01-27 02:34:24.125: Epoch: 090 | F1 Score: 0.5465 | Loss: 0.2374
+2026-01-27 02:34:24.161: Epoch: 100 | F1 Score: 0.5541 | Loss: 0.2336
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 312.24epoch/s]2026-01-27 02:34:24.161: Average training time per epoch: 0.0028s
+2026-01-27 02:34:24.162: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_2_0
+2026-01-27 02:34:24.164: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_2_0
+2026-01-27 02:34:24.165: training target models, run 0, shard 3
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:24.202: Epoch: 010 | F1 Score: 0.3709 | Loss: 0.8980
+2026-01-27 02:34:24.224: Epoch: 020 | F1 Score: 0.4219 | Loss: 0.6632
+2026-01-27 02:34:24.251: Epoch: 030 | F1 Score: 0.4294 | Loss: 0.5660
+2026-01-27 02:34:24.274: Epoch: 040 | F1 Score: 0.4354 | Loss: 0.5288
+BaseTraining:  40%|████      | 40/100 [00:00<00:00, 395.37epoch/s]2026-01-27 02:34:24.301: Epoch: 050 | F1 Score: 0.4399 | Loss: 0.4334
+2026-01-27 02:34:24.395: Epoch: 060 | F1 Score: 0.4264 | Loss: 0.4026
+2026-01-27 02:34:24.415: Epoch: 070 | F1 Score: 0.4279 | Loss: 0.4112
+2026-01-27 02:34:24.468: Epoch: 080 | F1 Score: 0.4264 | Loss: 0.3238
+BaseTraining:  80%|████████  | 80/100 [00:00<00:00, 243.77epoch/s]2026-01-27 02:34:24.527: Epoch: 090 | F1 Score: 0.4324 | Loss: 0.2860
+2026-01-27 02:34:24.611: Epoch: 100 | F1 Score: 0.4249 | Loss: 0.2797
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 228.23epoch/s]2026-01-27 02:34:24.611: Average training time per epoch: 0.0036s
+2026-01-27 02:34:24.612: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_3_0
+2026-01-27 02:34:24.614: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_3_0
+2026-01-27 02:34:24.614: training target models, run 0, shard 4
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   9%|▉         | 9/100 [00:00<00:01, 88.93epoch/s]2026-01-27 02:34:24.747: Epoch: 010 | F1 Score: 0.3123 | Loss: 0.7458
+BaseTraining:  19%|█▉        | 19/100 [00:00<00:00, 95.14epoch/s]2026-01-27 02:34:24.827: Epoch: 020 | F1 Score: 0.3934 | Loss: 0.4627
+2026-01-27 02:34:24.874: Epoch: 030 | F1 Score: 0.4685 | Loss: 0.3702
+BaseTraining:  38%|███▊      | 38/100 [00:00<00:00, 137.62epoch/s]2026-01-27 02:34:24.948: Epoch: 040 | F1 Score: 0.4985 | Loss: 0.3383
+2026-01-27 02:34:25.017: Epoch: 050 | F1 Score: 0.5000 | Loss: 0.2696
+BaseTraining:  52%|█████▏    | 52/100 [00:00<00:00, 136.66epoch/s]2026-01-27 02:34:25.079: Epoch: 060 | F1 Score: 0.5075 | Loss: 0.2457
+BaseTraining:  69%|██████▉   | 69/100 [00:00<00:00, 148.46epoch/s]2026-01-27 02:34:25.131: Epoch: 070 | F1 Score: 0.5075 | Loss: 0.2163
+2026-01-27 02:34:25.175: Epoch: 080 | F1 Score: 0.5075 | Loss: 0.1978
+2026-01-27 02:34:25.226: Epoch: 090 | F1 Score: 0.5075 | Loss: 0.1854
+BaseTraining:  91%|█████████ | 91/100 [00:00<00:00, 171.54epoch/s]2026-01-27 02:34:25.261: Epoch: 100 | F1 Score: 0.5090 | Loss: 0.1751
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 156.01epoch/s]2026-01-27 02:34:25.261: Average training time per epoch: 0.0058s
+2026-01-27 02:34:25.262: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_4_0
+2026-01-27 02:34:25.264: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_4_0
+2026-01-27 02:34:25.264: training target models, run 0, shard 5
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:25.305: Epoch: 010 | F1 Score: 0.4790 | Loss: 1.0674
+2026-01-27 02:34:25.333: Epoch: 020 | F1 Score: 0.5646 | Loss: 0.6965
+2026-01-27 02:34:25.355: Epoch: 030 | F1 Score: 0.6381 | Loss: 0.4869
+2026-01-27 02:34:25.378: Epoch: 040 | F1 Score: 0.6471 | Loss: 0.3850
+BaseTraining:  40%|████      | 40/100 [00:00<00:00, 397.22epoch/s]2026-01-27 02:34:25.412: Epoch: 050 | F1 Score: 0.6351 | Loss: 0.3308
+2026-01-27 02:34:25.450: Epoch: 060 | F1 Score: 0.6381 | Loss: 0.2838
+2026-01-27 02:34:25.477: Epoch: 070 | F1 Score: 0.6366 | Loss: 0.2741
+2026-01-27 02:34:25.510: Epoch: 080 | F1 Score: 0.6351 | Loss: 0.2592
+BaseTraining:  80%|████████  | 80/100 [00:00<00:00, 336.42epoch/s]2026-01-27 02:34:25.549: Epoch: 090 | F1 Score: 0.6396 | Loss: 0.2389
+2026-01-27 02:34:25.623: Epoch: 100 | F1 Score: 0.6351 | Loss: 0.2206
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 289.25epoch/s]2026-01-27 02:34:25.623: Average training time per epoch: 0.0031s
+2026-01-27 02:34:25.624: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_5_0
+2026-01-27 02:34:25.626: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_5_0
+2026-01-27 02:34:25.626: training target models, run 0, shard 6
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:25.741: Epoch: 010 | F1 Score: 0.3288 | Loss: 0.9749
+BaseTraining:  13%|█▎        | 13/100 [00:00<00:00, 124.70epoch/s]2026-01-27 02:34:25.832: Epoch: 020 | F1 Score: 0.4249 | Loss: 0.6800
+2026-01-27 02:34:25.872: Epoch: 030 | F1 Score: 0.4640 | Loss: 0.5358
+BaseTraining:  30%|███       | 30/100 [00:00<00:00, 148.85epoch/s]2026-01-27 02:34:25.901: Epoch: 040 | F1 Score: 0.4700 | Loss: 0.4065
+2026-01-27 02:34:25.940: Epoch: 050 | F1 Score: 0.4790 | Loss: 0.3478
+BaseTraining:  57%|█████▋    | 57/100 [00:00<00:00, 203.06epoch/s]2026-01-27 02:34:25.991: Epoch: 060 | F1 Score: 0.4685 | Loss: 0.2797
+2026-01-27 02:34:26.024: Epoch: 070 | F1 Score: 0.4670 | Loss: 0.2359
+2026-01-27 02:34:26.070: Epoch: 080 | F1 Score: 0.4700 | Loss: 0.2169
+BaseTraining:  82%|████████▏ | 82/100 [00:00<00:00, 220.54epoch/s]2026-01-27 02:34:26.109: Epoch: 090 | F1 Score: 0.4745 | Loss: 0.1822
+2026-01-27 02:34:26.183: Epoch: 100 | F1 Score: 0.4865 | Loss: 0.1828
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 188.15epoch/s]2026-01-27 02:34:26.197: Average training time per epoch: 0.0047s
+2026-01-27 02:34:26.198: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_6_0
+2026-01-27 02:34:26.203: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_6_0
+2026-01-27 02:34:26.203: training target models, run 0, shard 7
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:26.285: Epoch: 010 | F1 Score: 0.3468 | Loss: 1.1497
+2026-01-27 02:34:26.314: Epoch: 020 | F1 Score: 0.3694 | Loss: 0.7483
+BaseTraining:  24%|██▍       | 24/100 [00:00<00:00, 236.82epoch/s]2026-01-27 02:34:26.335: Epoch: 030 | F1 Score: 0.4189 | Loss: 0.5101
+2026-01-27 02:34:26.363: Epoch: 040 | F1 Score: 0.4700 | Loss: 0.3772
+2026-01-27 02:34:26.439: Epoch: 050 | F1 Score: 0.4940 | Loss: 0.2972
+BaseTraining:  50%|█████     | 50/100 [00:00<00:00, 221.20epoch/s]2026-01-27 02:34:26.480: Epoch: 060 | F1 Score: 0.5045 | Loss: 0.2647
+2026-01-27 02:34:26.509: Epoch: 070 | F1 Score: 0.5075 | Loss: 0.2506
+2026-01-27 02:34:26.561: Epoch: 080 | F1 Score: 0.5090 | Loss: 0.2248
+BaseTraining:  80%|████████  | 80/100 [00:00<00:00, 229.35epoch/s]2026-01-27 02:34:26.608: Epoch: 090 | F1 Score: 0.5150 | Loss: 0.2096
+2026-01-27 02:34:26.663: Epoch: 100 | F1 Score: 0.5180 | Loss: 0.1909
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 225.60epoch/s]2026-01-27 02:34:26.664: Average training time per epoch: 0.0035s
+2026-01-27 02:34:26.664: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_7_0
+2026-01-27 02:34:26.666: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_7_0
+2026-01-27 02:34:26.667: training target models, run 0, shard 8
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:26.783: Epoch: 010 | F1 Score: 0.3243 | Loss: 1.0293
+BaseTraining:  10%|█         | 10/100 [00:00<00:00, 96.98epoch/s]2026-01-27 02:34:26.817: Epoch: 020 | F1 Score: 0.4505 | Loss: 0.7226
+2026-01-27 02:34:26.843: Epoch: 030 | F1 Score: 0.4940 | Loss: 0.5098
+2026-01-27 02:34:26.870: Epoch: 040 | F1 Score: 0.5225 | Loss: 0.3831
+BaseTraining:  46%|████▌     | 46/100 [00:00<00:00, 248.38epoch/s]2026-01-27 02:34:26.901: Epoch: 050 | F1 Score: 0.5345 | Loss: 0.3104
+2026-01-27 02:34:26.935: Epoch: 060 | F1 Score: 0.5195 | Loss: 0.2523
+2026-01-27 02:34:27.025: Epoch: 070 | F1 Score: 0.5420 | Loss: 0.2290
+BaseTraining:  71%|███████   | 71/100 [00:00<00:00, 194.88epoch/s]2026-01-27 02:34:27.124: Epoch: 080 | F1 Score: 0.5255 | Loss: 0.2037
+2026-01-27 02:34:27.162: Epoch: 090 | F1 Score: 0.5285 | Loss: 0.1962
+BaseTraining:  92%|█████████▏| 92/100 [00:00<00:00, 183.17epoch/s]2026-01-27 02:34:27.205: Epoch: 100 | F1 Score: 0.5330 | Loss: 0.1918
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 190.40epoch/s]2026-01-27 02:34:27.205: Average training time per epoch: 0.0046s
+2026-01-27 02:34:27.206: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_8_0
+2026-01-27 02:34:27.208: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_8_0
+2026-01-27 02:34:27.208: training target models, run 0, shard 9
+
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:34:27.244: Epoch: 010 | F1 Score: 0.4700 | Loss: 1.2050
+2026-01-27 02:34:27.284: Epoch: 020 | F1 Score: 0.5646 | Loss: 0.8011
+2026-01-27 02:34:27.312: Epoch: 030 | F1 Score: 0.5916 | Loss: 0.5557
+BaseTraining:  32%|███▏      | 32/100 [00:00<00:00, 313.52epoch/s]2026-01-27 02:34:27.357: Epoch: 040 | F1 Score: 0.5736 | Loss: 0.4222
+2026-01-27 02:34:27.426: Epoch: 050 | F1 Score: 0.5706 | Loss: 0.3312
+2026-01-27 02:34:27.465: Epoch: 060 | F1 Score: 0.5736 | Loss: 0.2965
+BaseTraining:  64%|██████▍   | 64/100 [00:00<00:00, 220.46epoch/s]2026-01-27 02:34:27.562: Epoch: 070 | F1 Score: 0.5811 | Loss: 0.2718
+2026-01-27 02:34:27.700: Epoch: 080 | F1 Score: 0.5766 | Loss: 0.2540
+BaseTraining:  88%|████████▊ | 88/100 [00:00<00:00, 150.93epoch/s]2026-01-27 02:34:27.758: Epoch: 090 | F1 Score: 0.5871 | Loss: 0.2298
+2026-01-27 02:34:27.826: Epoch: 100 | F1 Score: 0.5811 | Loss: 0.2093
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 163.54epoch/s]2026-01-27 02:34:27.827: Average training time per epoch: 0.0056s
+2026-01-27 02:34:27.827: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_9_0
+2026-01-27 02:34:27.836: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_9_0
+2026-01-27 02:34:27.836: aggregating submodels
+2026-01-27 02:34:27.836: Attention Aggregator initialized on device: cuda
+2026-01-27 02:34:27.886: Saving posteriors and node features.
+2026-01-27 02:34:27.886: save_posteriors ./data/SGEraser/analysis_data/posteriors/citeseer/GIN_lpa_base_10_0.005_0
+2026-01-27 02:34:28.273: Attention Aggregation Epoch [10/50], Loss: 0.7680
+2026-01-27 02:34:28.447: Attention Aggregation Epoch [20/50], Loss: 0.3427
+2026-01-27 02:34:28.570: Attention Aggregation Epoch [30/50], Loss: 0.0995
+2026-01-27 02:34:28.642: Attention Aggregation Epoch [40/50], Loss: 0.0447
+2026-01-27 02:34:28.729: Attention Aggregation Epoch [50/50], Loss: 0.0376
+2026-01-27 02:34:28.743: Attention-based Aggregation Results - Metric: 0.9850, Time: 0.85s
+2026-01-27 02:34:28.744: Attention Weights Stats - Mean: 0.1000, Std: 0.1617
+2026-01-27 02:34:28.744: Final Test F1: 0.984984984984985
+2026-01-27 02:34:28.745: load_shard_data ./data/SGEraser/processed/citeseer/shard_data_lpa_base_10_0.005_0
+2026-01-27 02:34:29.032: load_saved_data ./data/SGEraser/processed/citeseer/train_data
+2026-01-27 02:34:29.228: load_train_graph ./data/SGEraser/processed/citeseer/train_graph
+2026-01-27 02:34:29.234: load_train_test_split ./data/processed/transductive/citeseer0.8_0_0.2.pkl
+2026-01-27 02:34:29.384: aggregating submodels
+2026-01-27 02:34:29.384: Attention Aggregator initialized on device: cuda
+2026-01-27 02:34:53.242: Saving posteriors and node features.
+2026-01-27 02:34:53.242: save_posteriors ./data/SGEraser/analysis_data/posteriors/citeseer/GIN_lpa_base_10_0.005_0
+2026-01-27 02:34:53.412: Attention Aggregation Epoch [10/50], Loss: 0.6578
+2026-01-27 02:34:53.541: Attention Aggregation Epoch [20/50], Loss: 0.1561
+2026-01-27 02:34:53.670: Attention Aggregation Epoch [30/50], Loss: 0.0433
+2026-01-27 02:34:53.833: Attention Aggregation Epoch [40/50], Loss: 0.0257
+2026-01-27 02:34:53.922: Attention Aggregation Epoch [50/50], Loss: 0.0230
+2026-01-27 02:34:53.927: Attention-based Aggregation Results - Metric: 0.9910, Time: 0.68s
+2026-01-27 02:34:53.927: Attention Weights Stats - Mean: 0.1000, Std: 0.1773
+2026-01-27 02:34:53.928: Final Test F1: 0.990990990990991
+2026-01-27 02:34:53.928: Run 0 - F1 score before unlearning: 0.9910
+2026-01-27 02:34:54.005: Data(x=[894, 3703], edge_index=[2, 1410], y=[894], train_mask=[894], test_mask=[894], train_edge_index=[2, 1410], test_edge_index=[2, 324])
+2026-01-27 02:34:54.105: Data(x=[891, 3703], edge_index=[2, 998], y=[891], train_mask=[891], test_mask=[891], train_edge_index=[2, 998], test_edge_index=[2, 324])
+2026-01-27 02:34:54.212: Data(x=[912, 3703], edge_index=[2, 776], y=[912], train_mask=[912], test_mask=[912], train_edge_index=[2, 776], test_edge_index=[2, 324])
+2026-01-27 02:34:54.283: Data(x=[938, 3703], edge_index=[2, 1328], y=[938], train_mask=[938], test_mask=[938], train_edge_index=[2, 1328], test_edge_index=[2, 324])
+2026-01-27 02:34:54.343: Data(x=[901, 3703], edge_index=[2, 1094], y=[901], train_mask=[901], test_mask=[901], train_edge_index=[2, 1094], test_edge_index=[2, 324])
+2026-01-27 02:34:54.446: Data(x=[891, 3703], edge_index=[2, 748], y=[891], train_mask=[891], test_mask=[891], train_edge_index=[2, 748], test_edge_index=[2, 324])
+2026-01-27 02:34:54.535: Data(x=[880, 3703], edge_index=[2, 1110], y=[880], train_mask=[880], test_mask=[880], train_edge_index=[2, 1110], test_edge_index=[2, 324])
+2026-01-27 02:34:54.630: Data(x=[902, 3703], edge_index=[2, 736], y=[902], train_mask=[902], test_mask=[902], train_edge_index=[2, 736], test_edge_index=[2, 324])
+2026-01-27 02:34:54.692: Data(x=[891, 3703], edge_index=[2, 848], y=[891], train_mask=[891], test_mask=[891], train_edge_index=[2, 846], test_edge_index=[2, 324])
+2026-01-27 02:34:54.831: Data(x=[889, 3703], edge_index=[2, 818], y=[889], train_mask=[889], test_mask=[889], train_edge_index=[2, 816], test_edge_index=[2, 324])
+2026-01-27 02:34:54.832: saving unlearned data ./data/SGEraser/processed/citeseer/unlearned_0.1_train_graph
+2026-01-27 02:34:54.862: saving unlearned data ./data/SGEraser/processed/citeseer/unlearned_0.1_train_data
+2026-01-27 02:34:55.116: saving unlearned data ./data/SGEraser/processed/citeseer/unlearned_0.1_shard_data
+2026-01-27 02:34:55.857: training target models, shard 0
+
+unlearned train data: Data(x=[894, 3703], edge_index=[2, 1410], y=[894], train_mask=[894], test_mask=[894], train_edge_index=[2, 1410], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   1%|          | 1/100 [00:04<07:00,  4.24s/epoch]BaseTraining:   2%|▏         | 2/100 [00:08<07:23,  4.52s/epoch]BaseTraining:   3%|▎         | 3/100 [00:13<07:15,  4.49s/epoch]BaseTraining:   4%|▍         | 4/100 [00:17<07:06,  4.44s/epoch]BaseTraining:   5%|▌         | 5/100 [00:22<07:09,  4.52s/epoch]BaseTraining:   6%|▌         | 6/100 [00:26<06:49,  4.36s/epoch]BaseTraining:   7%|▋         | 7/100 [00:29<05:58,  3.85s/epoch]BaseTraining:   8%|▊         | 8/100 [00:33<06:06,  3.99s/epoch]BaseTraining:   9%|▉         | 9/100 [00:38<06:21,  4.19s/epoch]2026-01-27 02:35:40.376: Epoch: 010 | F1 Score: 0.2477 | Loss: 0.9775
+BaseTraining:  10%|█         | 10/100 [00:44<07:15,  4.84s/epoch]BaseTraining:  11%|█         | 11/100 [00:47<06:10,  4.17s/epoch]BaseTraining:  12%|█▏        | 12/100 [00:50<05:36,  3.83s/epoch]BaseTraining:  13%|█▎        | 13/100 [00:53<05:10,  3.57s/epoch]BaseTraining:  14%|█▍        | 14/100 [00:56<04:56,  3.45s/epoch]BaseTraining:  15%|█▌        | 15/100 [00:59<04:42,  3.32s/epoch]BaseTraining:  16%|█▌        | 16/100 [01:03<04:48,  3.44s/epoch]BaseTraining:  17%|█▋        | 17/100 [01:06<04:43,  3.42s/epoch]BaseTraining:  18%|█▊        | 18/100 [01:10<04:57,  3.63s/epoch]BaseTraining:  19%|█▉        | 19/100 [01:14<05:07,  3.80s/epoch]2026-01-27 02:36:17.007: Epoch: 020 | F1 Score: 0.2673 | Loss: 0.7098
+BaseTraining:  20%|██        | 20/100 [01:21<06:05,  4.57s/epoch]BaseTraining:  21%|██        | 21/100 [01:25<05:54,  4.48s/epoch]BaseTraining:  22%|██▏       | 22/100 [01:30<05:57,  4.58s/epoch]BaseTraining:  23%|██▎       | 23/100 [01:34<05:54,  4.60s/epoch]BaseTraining:  24%|██▍       | 24/100 [01:39<06:01,  4.75s/epoch]BaseTraining:  25%|██▌       | 25/100 [01:44<05:55,  4.74s/epoch]BaseTraining:  26%|██▌       | 26/100 [01:49<05:54,  4.79s/epoch]BaseTraining:  27%|██▋       | 27/100 [01:54<05:43,  4.71s/epoch]BaseTraining:  28%|██▊       | 28/100 [01:58<05:35,  4.67s/epoch]BaseTraining:  29%|██▉       | 29/100 [02:03<05:38,  4.77s/epoch]2026-01-27 02:37:07.004: Epoch: 030 | F1 Score: 0.2718 | Loss: 0.5875
+BaseTraining:  30%|███       | 30/100 [02:11<06:29,  5.57s/epoch]BaseTraining:  31%|███       | 31/100 [02:16<06:15,  5.44s/epoch]BaseTraining:  32%|███▏      | 32/100 [02:21<06:13,  5.50s/epoch]BaseTraining:  33%|███▎      | 33/100 [02:27<06:05,  5.46s/epoch]BaseTraining:  34%|███▍      | 34/100 [02:32<05:55,  5.38s/epoch]BaseTraining:  35%|███▌      | 35/100 [02:37<05:44,  5.29s/epoch]BaseTraining:  36%|███▌      | 36/100 [02:42<05:35,  5.24s/epoch]BaseTraining:  37%|███▋      | 37/100 [02:47<05:29,  5.23s/epoch]BaseTraining:  38%|███▊      | 38/100 [02:52<05:15,  5.09s/epoch]BaseTraining:  39%|███▉      | 39/100 [02:56<04:48,  4.72s/epoch]2026-01-27 02:37:59.249: Epoch: 040 | F1 Score: 0.2868 | Loss: 0.4769
+BaseTraining:  40%|████      | 40/100 [03:03<05:22,  5.37s/epoch]BaseTraining:  41%|████      | 41/100 [03:07<04:49,  4.91s/epoch]BaseTraining:  42%|████▏     | 42/100 [03:10<04:21,  4.51s/epoch]BaseTraining:  43%|████▎     | 43/100 [03:13<03:53,  4.10s/epoch]BaseTraining:  44%|████▍     | 44/100 [03:17<03:38,  3.90s/epoch]BaseTraining:  45%|████▌     | 45/100 [03:20<03:24,  3.72s/epoch]BaseTraining:  46%|████▌     | 46/100 [03:23<03:13,  3.59s/epoch]BaseTraining:  47%|████▋     | 47/100 [03:27<03:06,  3.52s/epoch]BaseTraining:  48%|████▊     | 48/100 [03:30<03:02,  3.51s/epoch]BaseTraining:  49%|████▉     | 49/100 [03:34<02:56,  3.47s/epoch]2026-01-27 02:38:35.161: Epoch: 050 | F1 Score: 0.2853 | Loss: 0.4115
+BaseTraining:  50%|█████     | 50/100 [03:39<03:18,  3.96s/epoch]BaseTraining:  51%|█████     | 51/100 [03:43<03:11,  3.90s/epoch]BaseTraining:  52%|█████▏    | 52/100 [03:46<03:04,  3.84s/epoch]BaseTraining:  53%|█████▎    | 53/100 [03:51<03:12,  4.09s/epoch]BaseTraining:  54%|█████▍    | 54/100 [03:55<03:14,  4.23s/epoch]BaseTraining:  55%|█████▌    | 55/100 [04:00<03:12,  4.27s/epoch]BaseTraining:  56%|█████▌    | 56/100 [04:04<03:09,  4.30s/epoch]BaseTraining:  57%|█████▋    | 57/100 [04:08<03:02,  4.24s/epoch]BaseTraining:  58%|█████▊    | 58/100 [04:12<02:56,  4.20s/epoch]BaseTraining:  59%|█████▉    | 59/100 [04:17<02:52,  4.21s/epoch]2026-01-27 02:39:18.526: Epoch: 060 | F1 Score: 0.3078 | Loss: 0.3586
+BaseTraining:  60%|██████    | 60/100 [04:22<03:03,  4.59s/epoch]BaseTraining:  61%|██████    | 61/100 [04:25<02:40,  4.13s/epoch]BaseTraining:  62%|██████▏   | 62/100 [04:29<02:30,  3.97s/epoch]BaseTraining:  63%|██████▎   | 63/100 [04:33<02:25,  3.92s/epoch]BaseTraining:  64%|██████▍   | 64/100 [04:36<02:15,  3.76s/epoch]BaseTraining:  65%|██████▌   | 65/100 [04:39<02:08,  3.68s/epoch]BaseTraining:  66%|██████▌   | 66/100 [04:43<02:04,  3.65s/epoch]BaseTraining:  67%|██████▋   | 67/100 [04:47<01:59,  3.63s/epoch]BaseTraining:  68%|██████▊   | 68/100 [04:50<01:53,  3.55s/epoch]BaseTraining:  69%|██████▉   | 69/100 [04:54<01:50,  3.58s/epoch]2026-01-27 02:39:55.883: Epoch: 070 | F1 Score: 0.2943 | Loss: 0.3352
+BaseTraining:  70%|███████   | 70/100 [05:00<02:07,  4.26s/epoch]BaseTraining:  71%|███████   | 71/100 [05:03<01:55,  3.97s/epoch]BaseTraining:  72%|███████▏  | 72/100 [05:06<01:45,  3.77s/epoch]BaseTraining:  73%|███████▎  | 73/100 [05:09<01:38,  3.64s/epoch]BaseTraining:  74%|███████▍  | 74/100 [05:13<01:31,  3.50s/epoch]BaseTraining:  75%|███████▌  | 75/100 [05:15<01:20,  3.24s/epoch]BaseTraining:  76%|███████▌  | 76/100 [05:18<01:16,  3.19s/epoch]BaseTraining:  77%|███████▋  | 77/100 [05:22<01:14,  3.22s/epoch]BaseTraining:  78%|███████▊  | 78/100 [05:25<01:11,  3.26s/epoch]BaseTraining:  79%|███████▉  | 79/100 [05:28<01:08,  3.27s/epoch]2026-01-27 02:40:29.828: Epoch: 080 | F1 Score: 0.2988 | Loss: 0.2998
+BaseTraining:  80%|████████  | 80/100 [05:33<01:16,  3.84s/epoch]BaseTraining:  81%|████████  | 81/100 [05:37<01:09,  3.68s/epoch]BaseTraining:  82%|████████▏ | 82/100 [05:40<01:04,  3.58s/epoch]BaseTraining:  83%|████████▎ | 83/100 [05:43<00:59,  3.51s/epoch]BaseTraining:  84%|████████▍ | 84/100 [05:48<00:58,  3.67s/epoch]BaseTraining:  85%|████████▌ | 85/100 [05:52<00:56,  3.78s/epoch]BaseTraining:  86%|████████▌ | 86/100 [05:55<00:52,  3.78s/epoch]BaseTraining:  87%|████████▋ | 87/100 [05:59<00:49,  3.81s/epoch]BaseTraining:  88%|████████▊ | 88/100 [06:03<00:46,  3.85s/epoch]BaseTraining:  89%|████████▉ | 89/100 [06:07<00:43,  3.94s/epoch]2026-01-27 02:41:09.545: Epoch: 090 | F1 Score: 0.3033 | Loss: 0.2704
+BaseTraining:  90%|█████████ | 90/100 [06:13<00:45,  4.53s/epoch]BaseTraining:  91%|█████████ | 91/100 [06:17<00:37,  4.19s/epoch]BaseTraining:  92%|█████████▏| 92/100 [06:20<00:32,  4.02s/epoch]BaseTraining:  93%|█████████▎| 93/100 [06:24<00:26,  3.83s/epoch]BaseTraining:  94%|█████████▍| 94/100 [06:26<00:21,  3.55s/epoch]BaseTraining:  95%|█████████▌| 95/100 [06:29<00:16,  3.37s/epoch]BaseTraining:  96%|█████████▌| 96/100 [06:33<00:13,  3.36s/epoch]BaseTraining:  97%|█████████▋| 97/100 [06:35<00:09,  3.16s/epoch]BaseTraining:  98%|█████████▊| 98/100 [06:38<00:05,  3.00s/epoch]BaseTraining:  99%|█████████▉| 99/100 [06:41<00:02,  2.91s/epoch]2026-01-27 02:41:41.592: Epoch: 100 | F1 Score: 0.3048 | Loss: 0.2498
+BaseTraining: 100%|██████████| 100/100 [06:45<00:00,  3.37s/epoch]BaseTraining: 100%|██████████| 100/100 [06:45<00:00,  4.06s/epoch]2026-01-27 02:41:41.593: Average training time per epoch: 3.8677s
+2026-01-27 02:41:41.593: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_0_0_332_unlearned
+2026-01-27 02:41:41.598: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_0_0_332_unlearned
+2026-01-27 02:41:41.598: training target models, shard 1
+
+unlearned train data: Data(x=[891, 3703], edge_index=[2, 998], y=[891], train_mask=[891], test_mask=[891], train_edge_index=[2, 998], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:41.667: Epoch: 010 | F1 Score: 0.2733 | Loss: 0.6955
+2026-01-27 02:41:41.702: Epoch: 020 | F1 Score: 0.3003 | Loss: 0.4781
+2026-01-27 02:41:41.745: Epoch: 030 | F1 Score: 0.3138 | Loss: 0.3460
+BaseTraining:  30%|███       | 30/100 [00:00<00:00, 264.34epoch/s]2026-01-27 02:41:41.774: Epoch: 040 | F1 Score: 0.3168 | Loss: 0.2819
+2026-01-27 02:41:41.828: Epoch: 050 | F1 Score: 0.3243 | Loss: 0.2248
+BaseTraining:  57%|█████▋    | 57/100 [00:00<00:00, 263.02epoch/s]2026-01-27 02:41:41.857: Epoch: 060 | F1 Score: 0.3318 | Loss: 0.2060
+2026-01-27 02:41:41.891: Epoch: 070 | F1 Score: 0.3468 | Loss: 0.1662
+2026-01-27 02:41:41.919: Epoch: 080 | F1 Score: 0.3544 | Loss: 0.1486
+BaseTraining:  85%|████████▌ | 85/100 [00:00<00:00, 266.43epoch/s]2026-01-27 02:41:41.976: Epoch: 090 | F1 Score: 0.3498 | Loss: 0.1402
+2026-01-27 02:41:42.006: Epoch: 100 | F1 Score: 0.3634 | Loss: 0.1248
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 267.13epoch/s]2026-01-27 02:41:42.006: Average training time per epoch: 0.0032s
+2026-01-27 02:41:42.007: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_1_0_332_unlearned
+2026-01-27 02:41:42.013: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_1_0_332_unlearned
+2026-01-27 02:41:42.013: training target models, shard 2
+
+unlearned train data: Data(x=[912, 3703], edge_index=[2, 776], y=[912], train_mask=[912], test_mask=[912], train_edge_index=[2, 776], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:42.056: Epoch: 010 | F1 Score: 0.3483 | Loss: 1.1692
+2026-01-27 02:41:42.101: Epoch: 020 | F1 Score: 0.4129 | Loss: 0.7833
+BaseTraining:  28%|██▊       | 28/100 [00:00<00:00, 279.84epoch/s]2026-01-27 02:41:42.140: Epoch: 030 | F1 Score: 0.4595 | Loss: 0.5749
+2026-01-27 02:41:42.184: Epoch: 040 | F1 Score: 0.5045 | Loss: 0.4485
+2026-01-27 02:41:42.260: Epoch: 050 | F1 Score: 0.5015 | Loss: 0.3717
+BaseTraining:  56%|█████▌    | 56/100 [00:00<00:00, 215.03epoch/s]2026-01-27 02:41:42.294: Epoch: 060 | F1 Score: 0.5345 | Loss: 0.3337
+2026-01-27 02:41:42.350: Epoch: 070 | F1 Score: 0.5345 | Loss: 0.2943
+BaseTraining:  79%|███████▉  | 79/100 [00:00<00:00, 206.43epoch/s]2026-01-27 02:41:42.407: Epoch: 080 | F1 Score: 0.5541 | Loss: 0.2734
+2026-01-27 02:41:42.446: Epoch: 090 | F1 Score: 0.5571 | Loss: 0.2545
+2026-01-27 02:41:42.512: Epoch: 100 | F1 Score: 0.5601 | Loss: 0.2478
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 205.76epoch/s]2026-01-27 02:41:42.513: Average training time per epoch: 0.0039s
+2026-01-27 02:41:42.513: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_2_0_332_unlearned
+2026-01-27 02:41:42.528: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_2_0_332_unlearned
+2026-01-27 02:41:42.528: training target models, shard 3
+
+unlearned train data: Data(x=[938, 3703], edge_index=[2, 1328], y=[938], train_mask=[938], test_mask=[938], train_edge_index=[2, 1328], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:42.588: Epoch: 010 | F1 Score: 0.3363 | Loss: 0.9631
+2026-01-27 02:41:42.623: Epoch: 020 | F1 Score: 0.4084 | Loss: 0.7503
+2026-01-27 02:41:42.648: Epoch: 030 | F1 Score: 0.4399 | Loss: 0.6114
+BaseTraining:  31%|███       | 31/100 [00:00<00:00, 306.17epoch/s]2026-01-27 02:41:42.682: Epoch: 040 | F1 Score: 0.4595 | Loss: 0.5274
+2026-01-27 02:41:42.723: Epoch: 050 | F1 Score: 0.4670 | Loss: 0.4755
+2026-01-27 02:41:42.776: Epoch: 060 | F1 Score: 0.4745 | Loss: 0.4057
+BaseTraining:  62%|██████▏   | 62/100 [00:00<00:00, 262.37epoch/s]2026-01-27 02:41:42.804: Epoch: 070 | F1 Score: 0.4685 | Loss: 0.3889
+2026-01-27 02:41:42.839: Epoch: 080 | F1 Score: 0.4685 | Loss: 0.3698
+2026-01-27 02:41:42.860: Epoch: 090 | F1 Score: 0.4685 | Loss: 0.3273
+BaseTraining:  98%|█████████▊| 98/100 [00:00<00:00, 301.49epoch/s]2026-01-27 02:41:42.887: Epoch: 100 | F1 Score: 0.4610 | Loss: 0.3215
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 293.19epoch/s]2026-01-27 02:41:42.890: Average training time per epoch: 0.0030s
+2026-01-27 02:41:42.890: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_3_0_332_unlearned
+2026-01-27 02:41:42.911: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_3_0_332_unlearned
+2026-01-27 02:41:42.911: training target models, shard 4
+
+unlearned train data: Data(x=[901, 3703], edge_index=[2, 1094], y=[901], train_mask=[901], test_mask=[901], train_edge_index=[2, 1094], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:42.993: Epoch: 010 | F1 Score: 0.3273 | Loss: 0.8679
+BaseTraining:  18%|█▊        | 18/100 [00:00<00:00, 176.54epoch/s]2026-01-27 02:41:43.035: Epoch: 020 | F1 Score: 0.3844 | Loss: 0.5698
+2026-01-27 02:41:43.103: Epoch: 030 | F1 Score: 0.3934 | Loss: 0.4498
+BaseTraining:  36%|███▌      | 36/100 [00:00<00:00, 171.26epoch/s]2026-01-27 02:41:43.146: Epoch: 040 | F1 Score: 0.4129 | Loss: 0.3717
+2026-01-27 02:41:43.214: Epoch: 050 | F1 Score: 0.4264 | Loss: 0.3433
+BaseTraining:  54%|█████▍    | 54/100 [00:00<00:00, 155.05epoch/s]2026-01-27 02:41:43.270: Epoch: 060 | F1 Score: 0.4114 | Loss: 0.2911
+2026-01-27 02:41:43.327: Epoch: 070 | F1 Score: 0.4324 | Loss: 0.2770
+BaseTraining:  79%|███████▉  | 79/100 [00:00<00:00, 180.88epoch/s]2026-01-27 02:41:43.388: Epoch: 080 | F1 Score: 0.4309 | Loss: 0.2423
+2026-01-27 02:41:43.435: Epoch: 090 | F1 Score: 0.4204 | Loss: 0.2204
+2026-01-27 02:41:43.469: Epoch: 100 | F1 Score: 0.4279 | Loss: 0.2379
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 181.57epoch/s]2026-01-27 02:41:43.470: Average training time per epoch: 0.0049s
+2026-01-27 02:41:43.470: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_4_0_332_unlearned
+2026-01-27 02:41:43.479: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_4_0_332_unlearned
+2026-01-27 02:41:43.479: training target models, shard 5
+
+unlearned train data: Data(x=[891, 3703], edge_index=[2, 748], y=[891], train_mask=[891], test_mask=[891], train_edge_index=[2, 748], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:43.526: Epoch: 010 | F1 Score: 0.4114 | Loss: 1.1495
+2026-01-27 02:41:43.578: Epoch: 020 | F1 Score: 0.4610 | Loss: 0.7643
+BaseTraining:  22%|██▏       | 22/100 [00:00<00:00, 204.60epoch/s]2026-01-27 02:41:43.639: Epoch: 030 | F1 Score: 0.4850 | Loss: 0.5512
+2026-01-27 02:41:43.704: Epoch: 040 | F1 Score: 0.5225 | Loss: 0.4393
+BaseTraining:  43%|████▎     | 43/100 [00:00<00:00, 179.10epoch/s]2026-01-27 02:41:43.782: Epoch: 050 | F1 Score: 0.5330 | Loss: 0.3604
+2026-01-27 02:41:43.864: Epoch: 060 | F1 Score: 0.5495 | Loss: 0.3392
+BaseTraining:  62%|██████▏   | 62/100 [00:00<00:00, 154.82epoch/s]2026-01-27 02:41:43.929: Epoch: 070 | F1 Score: 0.5631 | Loss: 0.2989
+2026-01-27 02:41:43.972: Epoch: 080 | F1 Score: 0.5556 | Loss: 0.2801
+BaseTraining:  80%|████████  | 80/100 [00:00<00:00, 160.76epoch/s]2026-01-27 02:41:43.995: Epoch: 090 | F1 Score: 0.5646 | Loss: 0.2648
+2026-01-27 02:41:44.017: Epoch: 100 | F1 Score: 0.5706 | Loss: 0.2330
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 188.55epoch/s]2026-01-27 02:41:44.017: Average training time per epoch: 0.0046s
+2026-01-27 02:41:44.018: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_5_0_332_unlearned
+2026-01-27 02:41:44.020: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_5_0_332_unlearned
+2026-01-27 02:41:44.021: training target models, shard 6
+
+unlearned train data: Data(x=[880, 3703], edge_index=[2, 1110], y=[880], train_mask=[880], test_mask=[880], train_edge_index=[2, 1110], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:44.051: Epoch: 010 | F1 Score: 0.3258 | Loss: 0.9992
+2026-01-27 02:41:44.099: Epoch: 020 | F1 Score: 0.3664 | Loss: 0.7078
+2026-01-27 02:41:44.134: Epoch: 030 | F1 Score: 0.4054 | Loss: 0.5355
+BaseTraining:  30%|███       | 30/100 [00:00<00:00, 282.91epoch/s]2026-01-27 02:41:44.162: Epoch: 040 | F1 Score: 0.4129 | Loss: 0.4269
+2026-01-27 02:41:44.190: Epoch: 050 | F1 Score: 0.4249 | Loss: 0.3421
+2026-01-27 02:41:44.218: Epoch: 060 | F1 Score: 0.4565 | Loss: 0.2925
+BaseTraining:  66%|██████▌   | 66/100 [00:00<00:00, 324.69epoch/s]2026-01-27 02:41:44.252: Epoch: 070 | F1 Score: 0.4429 | Loss: 0.2378
+2026-01-27 02:41:44.313: Epoch: 080 | F1 Score: 0.4474 | Loss: 0.2298
+2026-01-27 02:41:44.352: Epoch: 090 | F1 Score: 0.4535 | Loss: 0.1967
+BaseTraining:  99%|█████████▉| 99/100 [00:00<00:00, 252.47epoch/s]2026-01-27 02:41:44.407: Epoch: 100 | F1 Score: 0.4535 | Loss: 0.2146
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 264.11epoch/s]2026-01-27 02:41:44.426: Average training time per epoch: 0.0032s
+2026-01-27 02:41:44.426: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_6_0_332_unlearned
+2026-01-27 02:41:44.429: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_6_0_332_unlearned
+2026-01-27 02:41:44.429: training target models, shard 7
+
+unlearned train data: Data(x=[902, 3703], edge_index=[2, 736], y=[902], train_mask=[902], test_mask=[902], train_edge_index=[2, 736], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:44.521: Epoch: 010 | F1 Score: 0.3423 | Loss: 1.2116
+BaseTraining:  19%|█▉        | 19/100 [00:00<00:00, 188.22epoch/s]2026-01-27 02:41:44.568: Epoch: 020 | F1 Score: 0.4264 | Loss: 0.7657
+2026-01-27 02:41:44.597: Epoch: 030 | F1 Score: 0.4625 | Loss: 0.5411
+2026-01-27 02:41:44.627: Epoch: 040 | F1 Score: 0.4865 | Loss: 0.4005
+2026-01-27 02:41:44.648: Epoch: 050 | F1 Score: 0.5045 | Loss: 0.3372
+BaseTraining:  50%|█████     | 50/100 [00:00<00:00, 253.78epoch/s]2026-01-27 02:41:44.669: Epoch: 060 | F1 Score: 0.5090 | Loss: 0.2862
+2026-01-27 02:41:44.690: Epoch: 070 | F1 Score: 0.5150 | Loss: 0.2549
+2026-01-27 02:41:44.713: Epoch: 080 | F1 Score: 0.5075 | Loss: 0.2482
+2026-01-27 02:41:44.735: Epoch: 090 | F1 Score: 0.5120 | Loss: 0.2173
+BaseTraining:  96%|█████████▌| 96/100 [00:00<00:00, 345.93epoch/s]2026-01-27 02:41:44.760: Epoch: 100 | F1 Score: 0.5030 | Loss: 0.2283
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 315.59epoch/s]2026-01-27 02:41:44.760: Average training time per epoch: 0.0024s
+2026-01-27 02:41:44.761: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_7_0_332_unlearned
+2026-01-27 02:41:44.763: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_7_0_332_unlearned
+2026-01-27 02:41:44.763: training target models, shard 8
+
+unlearned train data: Data(x=[891, 3703], edge_index=[2, 848], y=[891], train_mask=[891], test_mask=[891], train_edge_index=[2, 846], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:44.791: Epoch: 010 | F1 Score: 0.2402 | Loss: 1.0517
+2026-01-27 02:41:44.860: Epoch: 020 | F1 Score: 0.3604 | Loss: 0.7522
+BaseTraining:  26%|██▌       | 26/100 [00:00<00:00, 257.81epoch/s]2026-01-27 02:41:44.906: Epoch: 030 | F1 Score: 0.3949 | Loss: 0.5445
+2026-01-27 02:41:44.946: Epoch: 040 | F1 Score: 0.4429 | Loss: 0.3941
+2026-01-27 02:41:45.038: Epoch: 050 | F1 Score: 0.4535 | Loss: 0.3255
+BaseTraining:  52%|█████▏    | 52/100 [00:00<00:00, 182.28epoch/s]2026-01-27 02:41:45.078: Epoch: 060 | F1 Score: 0.4685 | Loss: 0.2873
+2026-01-27 02:41:45.126: Epoch: 070 | F1 Score: 0.4850 | Loss: 0.2632
+BaseTraining:  73%|███████▎  | 73/100 [00:00<00:00, 183.04epoch/s]2026-01-27 02:41:45.185: Epoch: 080 | F1 Score: 0.4820 | Loss: 0.2190
+2026-01-27 02:41:45.231: Epoch: 090 | F1 Score: 0.4820 | Loss: 0.2077
+BaseTraining:  93%|█████████▎| 93/100 [00:00<00:00, 188.23epoch/s]2026-01-27 02:41:45.301: Epoch: 100 | F1 Score: 0.4850 | Loss: 0.1948
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 184.02epoch/s]2026-01-27 02:41:45.313: Average training time per epoch: 0.0046s
+2026-01-27 02:41:45.314: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_8_0_332_unlearned
+2026-01-27 02:41:45.316: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_8_0_332_unlearned
+2026-01-27 02:41:45.317: training target models, shard 9
+
+unlearned train data: Data(x=[889, 3703], edge_index=[2, 818], y=[889], train_mask=[889], test_mask=[889], train_edge_index=[2, 816], test_edge_index=[2, 324])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-27 02:41:45.365: Epoch: 010 | F1 Score: 0.4520 | Loss: 1.1958
+2026-01-27 02:41:45.392: Epoch: 020 | F1 Score: 0.5556 | Loss: 0.8264
+BaseTraining:  28%|██▊       | 28/100 [00:00<00:00, 265.65epoch/s]2026-01-27 02:41:45.449: Epoch: 030 | F1 Score: 0.5691 | Loss: 0.6100
+2026-01-27 02:41:45.500: Epoch: 040 | F1 Score: 0.5736 | Loss: 0.4621
+2026-01-27 02:41:45.545: Epoch: 050 | F1 Score: 0.5826 | Loss: 0.4153
+BaseTraining:  55%|█████▌    | 55/100 [00:00<00:00, 241.00epoch/s]2026-01-27 02:41:45.601: Epoch: 060 | F1 Score: 0.5826 | Loss: 0.3376
+2026-01-27 02:41:45.658: Epoch: 070 | F1 Score: 0.5826 | Loss: 0.3032
+2026-01-27 02:41:45.691: Epoch: 080 | F1 Score: 0.5976 | Loss: 0.2558
+BaseTraining:  80%|████████  | 80/100 [00:00<00:00, 212.34epoch/s]2026-01-27 02:41:45.736: Epoch: 090 | F1 Score: 0.5826 | Loss: 0.2793
+2026-01-27 02:41:45.773: Epoch: 100 | F1 Score: 0.5871 | Loss: 0.2522
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 225.74epoch/s]2026-01-27 02:41:45.774: Average training time per epoch: 0.0039s
+2026-01-27 02:41:45.774: saving model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_9_0_332_unlearned
+2026-01-27 02:41:45.777: save_target_model ./data/SGEraser/citeseer/GIN_lpa_base_10_0.005_0_9_0_332_unlearned
+2026-01-27 02:41:45.777: aggregating submodels
+2026-01-27 02:41:45.777: Attention Aggregator initialized on device: cuda
+2026-01-27 02:42:06.663: Saving posteriors and node features.
+2026-01-27 02:42:06.663: save_posteriors ./data/SGEraser/analysis_data/posteriors/citeseer/GIN_lpa_base_10_0.005_0
+2026-01-27 02:42:06.830: Attention Aggregation Epoch [10/50], Loss: 0.7539
+2026-01-27 02:42:06.902: Attention Aggregation Epoch [20/50], Loss: 0.2884
+2026-01-27 02:42:06.954: Attention Aggregation Epoch [30/50], Loss: 0.0630
+2026-01-27 02:42:07.012: Attention Aggregation Epoch [40/50], Loss: 0.0227
+2026-01-27 02:42:07.088: Attention Aggregation Epoch [50/50], Loss: 0.0188
+2026-01-27 02:42:07.107: Attention-based Aggregation Results - Metric: 0.9970, Time: 0.44s
+2026-01-27 02:42:07.107: Attention Weights Stats - Mean: 0.1000, Std: 0.1603
+2026-01-27 02:42:07.108: Final Test F1: 0.996996996996997
+2026-01-27 02:42:07.109: unlearning_time:433.18065190315247
+2026-01-27 02:42:07.109: start cal AUC
+2026-01-27 02:42:07.109: loading unlearned data from ./data/SGEraser/processed/citeseer/unlearned_0.1_train_data
+2026-01-27 02:42:07.153: aggregating submodels
+
+MIA Progress:   0%|          | 0/100 [00:00<?, ?it/s]MIA Progress:   1%|          | 1/100 [00:28<46:56, 28.45s/it]MIA Progress:   2%|▏         | 2/100 [00:59<49:15, 30.16s/it]MIA Progress:   3%|▎         | 3/100 [01:30<49:16, 30.48s/it]MIA Progress:   4%|▍         | 4/100 [02:05<51:46, 32.36s/it]MIA Progress:   5%|▌         | 5/100 [02:39<51:59, 32.84s/it]MIA Progress:   6%|▌         | 6/100 [03:08<49:25, 31.55s/it]MIA Progress:   7%|▋         | 7/100 [03:41<49:20, 31.83s/it]MIA Progress:   8%|▊         | 8/100 [04:15<49:59, 32.60s/it]MIA Progress:   9%|▉         | 9/100 [04:42<47:05, 31.05s/it]MIA Progress:  10%|█         | 10/100 [05:21<49:57, 33.30s/it]MIA Progress:  11%|█         | 11/100 [06:06<54:38, 36.84s/it]MIA Progress:  12%|█▏        | 12/100 [06:43<54:21, 37.06s/it]MIA Progress:  13%|█▎        | 13/100 [07:17<52:04, 35.92s/it]MIA Progress:  14%|█▍        | 14/100 [07:50<50:19, 35.11s/it]MIA Progress:  15%|█▌        | 15/100 [08:17<46:18, 32.69s/it]MIA Progress:  16%|█▌        | 16/100 [08:53<47:19, 33.80s/it]MIA Progress:  17%|█▋        | 17/100 [09:39<51:34, 37.28s/it]MIA Progress:  18%|█▊        | 18/100 [10:25<54:46, 40.08s/it]MIA Progress:  19%|█▉        | 19/100 [10:55<49:58, 37.02s/it]MIA Progress:  20%|██        | 20/100 [11:35<50:26, 37.83s/it]MIA Progress:  21%|██        | 21/100 [12:20<52:34, 39.93s/it]MIA Progress:  22%|██▏       | 22/100 [13:02<52:51, 40.66s/it]MIA Progress:  23%|██▎       | 23/100 [13:34<48:50, 38.06s/it]MIA Progress:  24%|██▍       | 24/100 [14:02<44:33, 35.18s/it]MIA Progress:  25%|██▌       | 25/100 [14:35<42:56, 34.35s/it]MIA Progress:  26%|██▌       | 26/100 [15:12<43:32, 35.30s/it]MIA Progress:  27%|██▋       | 27/100 [15:48<43:08, 35.45s/it]MIA Progress:  28%|██▊       | 28/100 [16:22<42:03, 35.05s/it]MIA Progress:  29%|██▉       | 29/100 [17:04<43:42, 36.94s/it]MIA Progress:  30%|███       | 30/100 [17:45<44:28, 38.12s/it]MIA Progress:  31%|███       | 31/100 [18:24<44:26, 38.65s/it]MIA Progress:  32%|███▏      | 32/100 [19:02<43:23, 38.29s/it]MIA Progress:  33%|███▎      | 33/100 [19:40<42:36, 38.16s/it]MIA Progress:  34%|███▍      | 34/100 [20:19<42:11, 38.35s/it]MIA Progress:  35%|███▌      | 35/100 [20:46<38:08, 35.21s/it]MIA Progress:  36%|███▌      | 36/100 [21:25<38:42, 36.29s/it]MIA Progress:  37%|███▋      | 37/100 [22:04<38:50, 37.00s/it]MIA Progress:  38%|███▊      | 38/100 [22:36<36:41, 35.51s/it]MIA Progress:  39%|███▉      | 39/100 [23:08<34:59, 34.41s/it]MIA Progress:  40%|████      | 40/100 [23:40<33:44, 33.74s/it]MIA Progress:  41%|████      | 41/100 [24:14<33:15, 33.82s/it]MIA Progress:  42%|████▏     | 42/100 [24:49<32:59, 34.13s/it]MIA Progress:  43%|████▎     | 43/100 [25:24<32:46, 34.50s/it]MIA Progress:  44%|████▍     | 44/100 [26:03<33:28, 35.87s/it]MIA Progress:  45%|████▌     | 45/100 [26:35<31:49, 34.72s/it]MIA Progress:  46%|████▌     | 46/100 [27:02<29:11, 32.43s/it]MIA Progress:  47%|████▋     | 47/100 [27:33<28:04, 31.79s/it]MIA Progress:  48%|████▊     | 48/100 [28:01<26:45, 30.88s/it]MIA Progress:  49%|████▉     | 49/100 [28:35<26:59, 31.75s/it]MIA Progress:  50%|█████     | 50/100 [29:07<26:23, 31.67s/it]MIA Progress:  51%|█████     | 51/100 [29:37<25:27, 31.17s/it]MIA Progress:  52%|█████▏    | 52/100 [30:12<25:49, 32.28s/it]MIA Progress:  53%|█████▎    | 53/100 [30:54<27:43, 35.40s/it]MIA Progress:  54%|█████▍    | 54/100 [31:41<29:44, 38.80s/it]MIA Progress:  55%|█████▌    | 55/100 [32:27<30:42, 40.95s/it]MIA Progress:  56%|█████▌    | 56/100 [33:08<30:03, 40.99s/it]MIA Progress:  57%|█████▋    | 57/100 [33:50<29:31, 41.20s/it]MIA Progress:  58%|█████▊    | 58/100 [34:31<28:52, 41.25s/it]MIA Progress:  59%|█████▉    | 59/100 [35:07<27:00, 39.53s/it]MIA Progress:  60%|██████    | 60/100 [35:34<23:58, 35.97s/it]MIA Progress:  61%|██████    | 61/100 [36:04<22:12, 34.16s/it]MIA Progress:  62%|██████▏   | 62/100 [36:39<21:45, 34.36s/it]MIA Progress:  63%|██████▎   | 63/100 [37:07<20:04, 32.55s/it]MIA Progress:  64%|██████▍   | 64/100 [37:36<18:48, 31.35s/it]MIA Progress:  65%|██████▌   | 65/100 [38:07<18:12, 31.21s/it]MIA Progress:  66%|██████▌   | 66/100 [38:32<16:41, 29.47s/it]MIA Progress:  67%|██████▋   | 67/100 [39:00<16:01, 29.12s/it]MIA Progress:  68%|██████▊   | 68/100 [39:24<14:35, 27.35s/it]MIA Progress:  69%|██████▉   | 69/100 [39:52<14:16, 27.62s/it]MIA Progress:  70%|███████   | 70/100 [40:20<13:49, 27.65s/it]MIA Progress:  71%|███████   | 71/100 [40:51<13:56, 28.86s/it]MIA Progress:  72%|███████▏  | 72/100 [41:28<14:34, 31.22s/it]MIA Progress:  73%|███████▎  | 73/100 [42:03<14:34, 32.38s/it]MIA Progress:  74%|███████▍  | 74/100 [42:38<14:22, 33.17s/it]MIA Progress:  75%|███████▌  | 75/100 [43:09<13:30, 32.40s/it]MIA Progress:  76%|███████▌  | 76/100 [43:41<12:56, 32.35s/it]MIA Progress:  77%|███████▋  | 77/100 [44:13<12:23, 32.31s/it]MIA Progress:  78%|███████▊  | 78/100 [44:47<11:59, 32.71s/it]MIA Progress:  79%|███████▉  | 79/100 [45:23<11:46, 33.63s/it]MIA Progress:  80%|████████  | 80/100 [45:52<10:49, 32.50s/it]MIA Progress:  81%|████████  | 81/100 [46:19<09:45, 30.79s/it]MIA Progress:  82%|████████▏ | 82/100 [46:46<08:52, 29.61s/it]MIA Progress:  83%|████████▎ | 83/100 [47:13<08:11, 28.92s/it]MIA Progress:  84%|████████▍ | 84/100 [47:40<07:29, 28.10s/it]MIA Progress:  85%|████████▌ | 85/100 [48:08<07:04, 28.30s/it]MIA Progress:  86%|████████▌ | 86/100 [48:38<06:40, 28.61s/it]MIA Progress:  87%|████████▋ | 87/100 [49:08<06:18, 29.11s/it]MIA Progress:  88%|████████▊ | 88/100 [49:38<05:53, 29.46s/it]MIA Progress:  89%|████████▉ | 89/100 [50:12<05:38, 30.77s/it]MIA Progress:  90%|█████████ | 90/100 [50:46<05:16, 31.69s/it]MIA Progress:  91%|█████████ | 91/100 [51:23<05:00, 33.35s/it]MIA Progress:  92%|█████████▏| 92/100 [52:01<04:38, 34.78s/it]MIA Progress:  93%|█████████▎| 93/100 [52:37<04:04, 34.94s/it]MIA Progress:  94%|█████████▍| 94/100 [53:11<03:28, 34.67s/it]MIA Progress:  95%|█████████▌| 95/100 [53:44<02:50, 34.18s/it]MIA Progress:  96%|█████████▌| 96/100 [54:15<02:13, 33.32s/it]MIA Progress:  97%|█████████▋| 97/100 [54:36<01:28, 29.64s/it]MIA Progress:  98%|█████████▊| 98/100 [54:58<00:54, 27.27s/it]MIA Progress:  99%|█████████▉| 99/100 [55:19<00:25, 25.40s/it]MIA Progress: 100%|██████████| 100/100 [55:39<00:00, 23.68s/it]MIA Progress: 100%|██████████| 100/100 [55:39<00:00, 33.39s/it]2026-01-27 03:37:46.185: loading unlearned data from ./data/SGEraser/processed/citeseer/unlearned_0.1_train_data
+2026-01-27 03:37:46.307: aggregating submodels
+
+MIA Progress:   0%|          | 0/100 [00:00<?, ?it/s]MIA Progress:   1%|          | 1/100 [00:21<36:08, 21.90s/it]MIA Progress:   2%|▏         | 2/100 [00:45<37:17, 22.83s/it]MIA Progress:   3%|▎         | 3/100 [01:07<36:39, 22.68s/it]MIA Progress:   4%|▍         | 4/100 [01:31<36:35, 22.87s/it]MIA Progress:   5%|▌         | 5/100 [01:51<35:04, 22.15s/it]MIA Progress:   6%|▌         | 6/100 [02:11<33:35, 21.44s/it]MIA Progress:   7%|▋         | 7/100 [02:30<31:33, 20.37s/it]MIA Progress:   8%|▊         | 8/100 [02:48<30:17, 19.75s/it]MIA Progress:   9%|▉         | 9/100 [03:11<31:15, 20.61s/it]MIA Progress:  10%|█         | 10/100 [03:33<31:36, 21.07s/it]MIA Progress:  11%|█         | 11/100 [03:55<31:39, 21.34s/it]MIA Progress:  12%|█▏        | 12/100 [04:17<31:43, 21.64s/it]MIA Progress:  13%|█▎        | 13/100 [04:37<30:53, 21.31s/it]MIA Progress:  14%|█▍        | 14/100 [04:59<30:42, 21.43s/it]MIA Progress:  15%|█▌        | 15/100 [05:21<30:24, 21.47s/it]MIA Progress:  16%|█▌        | 16/100 [05:41<29:20, 20.96s/it]MIA Progress:  17%|█▋        | 17/100 [05:58<27:40, 20.01s/it]MIA Progress:  18%|█▊        | 18/100 [06:18<27:13, 19.92s/it]MIA Progress:  19%|█▉        | 19/100 [06:39<27:17, 20.22s/it]MIA Progress:  20%|██        | 20/100 [06:53<24:35, 18.45s/it]MIA Progress:  21%|██        | 21/100 [07:05<21:30, 16.33s/it]MIA Progress:  22%|██▏       | 22/100 [07:16<19:16, 14.82s/it]MIA Progress:  23%|██▎       | 23/100 [07:31<19:02, 14.83s/it]MIA Progress:  24%|██▍       | 24/100 [07:45<18:35, 14.68s/it]MIA Progress:  25%|██▌       | 25/100 [08:01<18:46, 15.02s/it]MIA Progress:  26%|██▌       | 26/100 [08:17<18:45, 15.22s/it]MIA Progress:  27%|██▋       | 27/100 [08:34<19:27, 16.00s/it]MIA Progress:  28%|██▊       | 28/100 [08:54<20:34, 17.14s/it]MIA Progress:  29%|██▉       | 29/100 [09:15<21:22, 18.07s/it]MIA Progress:  30%|███       | 30/100 [09:32<21:01, 18.02s/it]MIA Progress:  31%|███       | 31/100 [09:53<21:33, 18.75s/it]MIA Progress:  32%|███▏      | 32/100 [10:16<22:43, 20.06s/it]MIA Progress:  33%|███▎      | 33/100 [10:40<23:49, 21.33s/it]MIA Progress:  34%|███▍      | 34/100 [11:03<23:55, 21.75s/it]MIA Progress:  35%|███▌      | 35/100 [11:25<23:32, 21.73s/it]MIA Progress:  36%|███▌      | 36/100 [11:43<22:09, 20.77s/it]MIA Progress:  37%|███▋      | 37/100 [12:03<21:37, 20.60s/it]MIA Progress:  38%|███▊      | 38/100 [12:24<21:22, 20.69s/it]MIA Progress:  39%|███▉      | 39/100 [12:43<20:32, 20.20s/it]MIA Progress:  40%|████      | 40/100 [13:03<19:54, 19.91s/it]MIA Progress:  41%|████      | 41/100 [13:24<19:58, 20.32s/it]MIA Progress:  42%|████▏     | 42/100 [13:46<20:07, 20.82s/it]MIA Progress:  43%|████▎     | 43/100 [14:07<19:49, 20.88s/it]MIA Progress:  44%|████▍     | 44/100 [14:24<18:25, 19.74s/it]MIA Progress:  45%|████▌     | 45/100 [14:40<16:59, 18.54s/it]MIA Progress:  46%|████▌     | 46/100 [14:55<15:44, 17.48s/it]MIA Progress:  47%|████▋     | 47/100 [15:10<14:50, 16.80s/it]MIA Progress:  48%|████▊     | 48/100 [15:30<15:31, 17.92s/it]MIA Progress:  49%|████▉     | 49/100 [15:52<16:06, 18.96s/it]MIA Progress:  50%|█████     | 50/100 [16:12<16:09, 19.39s/it]MIA Progress:  51%|█████     | 51/100 [16:34<16:18, 19.97s/it]MIA Progress:  52%|█████▏    | 52/100 [16:56<16:37, 20.79s/it]MIA Progress:  53%|█████▎    | 53/100 [17:19<16:44, 21.38s/it]MIA Progress:  54%|█████▍    | 54/100 [17:43<16:59, 22.15s/it]MIA Progress:  55%|█████▌    | 55/100 [18:08<17:21, 23.15s/it]MIA Progress:  56%|█████▌    | 56/100 [18:32<17:08, 23.37s/it]MIA Progress:  57%|█████▋    | 57/100 [18:54<16:26, 22.95s/it]MIA Progress:  58%|█████▊    | 58/100 [19:16<15:51, 22.65s/it]MIA Progress:  59%|█████▉    | 59/100 [19:33<14:19, 20.96s/it]MIA Progress:  60%|██████    | 60/100 [19:48<12:46, 19.17s/it]MIA Progress:  61%|██████    | 61/100 [20:03<11:34, 17.80s/it]MIA Progress:  62%|██████▏   | 62/100 [20:15<10:13, 16.15s/it]MIA Progress:  63%|██████▎   | 63/100 [20:25<08:44, 14.18s/it]MIA Progress:  64%|██████▍   | 64/100 [20:36<07:58, 13.29s/it]MIA Progress:  65%|██████▌   | 65/100 [20:48<07:34, 13.00s/it]MIA Progress:  66%|██████▌   | 66/100 [21:00<07:04, 12.49s/it]MIA Progress:  67%|██████▋   | 67/100 [21:13<06:56, 12.62s/it]MIA Progress:  68%|██████▊   | 68/100 [21:30<07:28, 14.02s/it]MIA Progress:  69%|██████▉   | 69/100 [21:44<07:18, 14.13s/it]MIA Progress:  70%|███████   | 70/100 [21:59<07:09, 14.31s/it]MIA Progress:  71%|███████   | 71/100 [22:11<06:32, 13.52s/it]MIA Progress:  72%|███████▏  | 72/100 [22:14<04:50, 10.37s/it]MIA Progress:  73%|███████▎  | 73/100 [22:20<04:10,  9.28s/it]MIA Progress:  74%|███████▍  | 74/100 [22:32<04:22, 10.08s/it]MIA Progress:  75%|███████▌  | 75/100 [22:43<04:14, 10.20s/it]MIA Progress:  76%|███████▌  | 76/100 [22:55<04:19, 10.82s/it]MIA Progress:  77%|███████▋  | 77/100 [23:03<03:48,  9.91s/it]MIA Progress:  78%|███████▊  | 78/100 [23:09<03:10,  8.68s/it]MIA Progress:  79%|███████▉  | 79/100 [23:09<02:08,  6.12s/it]MIA Progress:  80%|████████  | 80/100 [23:09<01:26,  4.33s/it]MIA Progress:  81%|████████  | 81/100 [23:09<00:58,  3.08s/it]MIA Progress:  82%|████████▏ | 82/100 [23:09<00:39,  2.20s/it]MIA Progress:  83%|████████▎ | 83/100 [23:09<00:27,  1.59s/it]MIA Progress:  84%|████████▍ | 84/100 [23:10<00:18,  1.16s/it]MIA Progress:  85%|████████▌ | 85/100 [23:10<00:12,  1.16it/s]MIA Progress:  86%|████████▌ | 86/100 [23:10<00:09,  1.54it/s]MIA Progress:  87%|████████▋ | 87/100 [23:10<00:06,  1.99it/s]MIA Progress:  88%|████████▊ | 88/100 [23:10<00:04,  2.51it/s]MIA Progress:  89%|████████▉ | 89/100 [23:10<00:03,  3.06it/s]MIA Progress:  90%|█████████ | 90/100 [23:11<00:02,  3.62it/s]MIA Progress:  91%|█████████ | 91/100 [23:11<00:02,  4.14it/s]MIA Progress:  92%|█████████▏| 92/100 [23:11<00:01,  4.61it/s]MIA Progress:  93%|█████████▎| 93/100 [23:11<00:01,  5.01it/s]MIA Progress:  94%|█████████▍| 94/100 [23:11<00:01,  5.32it/s]MIA Progress:  95%|█████████▌| 95/100 [23:11<00:00,  5.57it/s]MIA Progress:  96%|█████████▌| 96/100 [23:11<00:00,  5.76it/s]MIA Progress:  97%|█████████▋| 97/100 [23:12<00:00,  5.90it/s]MIA Progress:  98%|█████████▊| 98/100 [23:12<00:00,  5.99it/s]MIA Progress:  99%|█████████▉| 99/100 [23:12<00:00,  6.04it/s]MIA Progress: 100%|██████████| 100/100 [23:12<00:00,  6.08it/s]MIA Progress: 100%|██████████| 100/100 [23:12<00:00, 13.93s/it]2026-01-27 04:00:58.958: Directly calculate the attack AUC
+2026-01-27 04:00:58.961: Attack_Model_B AUC: 0.6454 | Attack_Model_C AUC: 0
+2026-01-27 04:00:58.961: [34mPerformance Metrics:
+ - Forgetting Rate: 0.0061 ± 0.0000
+ - Modularity: 0.4448 ± 0.0000
+ - Normalized Cut: 0.1169 ± 0.0000
+ - Balance: 0.0208 ± 0.0000
+ - Poison F1 Score: 0.0000 ± 0.0000
+ - Before Unlearn F1 Score: 0.9910 ± 0.0000
+ - Unlearn F1 Score: 0.9970 ± 0.0000
+ - Unlearn Acc for Graph Cls: 0.0000 ± 0.0000
+ - Average AUC Score: 0.6454 ± 0.0000
+ - Average Partition Time: 0.0216 ± 0.0000 seconds
+ - Average Training Time: 0.0056 ± 0.0000 seconds
+ - Average Unlearning Time: 433.1807 ± 0.0000 seconds[0m
+2026-01-27 04:00:58.961: [0.02156425]
+2026-01-27 04:00:58.962: [433.1806519]
+

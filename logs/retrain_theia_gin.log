@@ -1,0 +1,303 @@
+nohup: ignoring input
+2026-01-29 10:45:55.675: my pid: 2960587
+2026-01-29 10:45:55.677: {'Budget': 0.1,
+ 'GIF_exp': 'unlearning',
+ 'GIF_method': 'GIF',
+ 'GNN_layer': 3,
+ 'GPR': False,
+ 'GST_delta': 0.0001,
+ 'GUIDE_methods': 'SR',
+ 'GUIDE_repair_methods': 'MixUp',
+ 'J': 5,
+ 'L': 3,
+ 'M': 0.25,
+ 'Q': 4,
+ 'RW': 20,
+ 'XdegNorm': False,
+ 'Y_binary': '0',
+ 'add_self_loops': True,
+ 'aggregator': 'mean',
+ 'alpha': 0.5,
+ 'alpha1': 0.8,
+ 'alpha2': 0.5,
+ 'analysis_path': 'analysis',
+ 'approx': 'cg',
+ 'axis_num': 1,
+ 'balance_train': False,
+ 'base_model': 'GIN',
+ 'batch_size': 64,
+ 'c': 0.5,
+ 'c1': 1.0,
+ 'cal_mem': False,
+ 'checkpoint_dir': './data/GNNDelete/checkpoint_node',
+ 'compare_gnorm': False,
+ 'compare_guo': False,
+ 'compare_retrain': False,
+ 'cuda': 1,
+ 'damp': 0.0,
+ 'damping': 0.0,
+ 'dataset': 'null',
+ 'dataset_name': 'theia',
+ 'decay': 0.1,
+ 'del_only': False,
+ 'del_path_suffix': 'unlearning_data/',
+ 'del_postfix': '',
+ 'delta': 0.0001,
+ 'depth': 300,
+ 'df': 'out',
+ 'df_idx': 'none',
+ 'df_size': 0.5,
+ 'disp': 5,
+ 'display_step': 10,
+ 'downstream_task': 'node',
+ 'dropout_times': 2,
+ 'early_stop': True,
+ 'edge_idx_start': 0,
+ 'emb_dim': 32,
+ 'eps': 1.0,
+ 'eval_on_cpu': False,
+ 'exp': 'sequence',
+ 'featNorm': False,
+ 'feature': False,
+ 'feature_update': True,
+ 'file_name': 'unlearning_results',
+ 'fix_random_seed': False,
+ 'folds': 10,
+ 'gamma_2': 1.0,
+ 'gaussian_mean': 0.0,
+ 'gaussian_std': 0.0,
+ 'hidden': [],
+ 'hidden_dim': 64,
+ 'hop_neighbors': 20,
+ 'in_dim': 128,
+ 'is_balanced': False,
+ 'is_constrained': True,
+ 'is_gen_embedding': True,
+ 'is_partition': True,
+ 'is_prune': False,
+ 'is_split': True,
+ 'is_train_target_model': True,
+ 'is_transductive': True,
+ 'is_use_test_batch': False,
+ 'is_use_train_batch': False,
+ 'iteration': 100,
+ 'kappa': 0.01,
+ 'l': 0.25,
+ 'l2': 1e-05,
+ 'lam': 0.01,
+ 'lambda': 1.0,
+ 'lambda_edge_unlearn': 1.0,
+ 'loss_fct': 'mse_mean',
+ 'loss_type': 'both_layerwise',
+ 'lr': 0.005,
+ 'max_degree': False,
+ 'neg_sample_random': 'non_connected',
+ 'no_retrain': True,
+ 'noise_mode': 'data',
+ 'noise_ratio': 0.1,
+ 'num_batch_removes': 5,
+ 'num_epochs': 100,
+ 'num_opt_samples': 1000,
+ 'num_removes': 10,
+ 'num_runs': 1,
+ 'num_shards': 1,
+ 'num_threads': 1,
+ 'num_unlearned_nodes': 270,
+ 'opt_decay': 0.0001,
+ 'opt_lr': 0.001,
+ 'opt_num_epochs': 20,
+ 'optimizer': 'Adam',
+ 'optuna': False,
+ 'out_dim': 64,
+ 'para1': 2.5,
+ 'para2': 0.01,
+ 'para3': 250,
+ 'para4': 0.1,
+ 'para5': 10,
+ 'parallel_unlearning': 1,
+ 'parameter_task': 'normal',
+ 'partition_method': 'random',
+ 'path': './data/ScaleGUN',
+ 'patience': 5,
+ 'poison': True,
+ 'ppr': False,
+ 'process': '',
+ 'prop_algo': 'MC',
+ 'prop_step': 3,
+ 'proportion_unlearned_edges': 0.1,
+ 'proportion_unlearned_edges_num': 0.0001,
+ 'proportion_unlearned_nodes': 0.1,
+ 'r': 0.5,
+ 'random_seed': 2024,
+ 'ratio_deleted_edges': 0,
+ 'regen_model': True,
+ 'removal_mode': 'node',
+ 'remove_guo': False,
+ 'repartition': False,
+ 'require_linear_span': True,
+ 'result_dir': './result/CGU',
+ 'retrain': False,
+ 'rm_disp_step': 1,
+ 'rmax': 0.0,
+ 'root_path': './',
+ 'scale': 1000000000,
+ 'shard_size_delta': 0.005,
+ 'sparsity_ratio': 0.1,
+ 'std': 0.01,
+ 'terminate_delta': 0,
+ 'test_batch': 5,
+ 'test_batch_size': 64,
+ 'test_freq': 10,
+ 'test_ratio': 0.2,
+ 'train_batch': 10,
+ 'train_mode': 'ovr',
+ 'train_ratio': 0.8,
+ 'train_sep': False,
+ 'trials': 3,
+ 'unlearn_feature_partial_ratio': 0.5,
+ 'unlearn_lr': 0.01,
+ 'unlearn_ratio': 0.1,
+ 'unlearn_task': 'node',
+ 'unlearn_trainer': 'BaseTrainer',
+ 'unlearning_epochs': 50,
+ 'unlearning_methods': 'Retrain',
+ 'unlearning_model': 'gnndelete_nodeemb',
+ 'use_adapt_gcs': False,
+ 'use_batch': False,
+ 'use_cross_entropy': False,
+ 'use_test_neighbors': True,
+ 'val_ratio': 0,
+ 'verbose': False,
+ 'wd': 0.0005,
+ 'weight_mode': 'test',
+ 'write': True,
+ 'x_iters': 3,
+ 'y_iters': 3}
+2026-01-29 10:45:56.055: Model Summary:
+2026-01-29 10:45:56.056: Total Parameters: 24,770
+2026-01-29 10:45:56.056: Trainable Parameters: 24,770
+2026-01-29 10:45:56.056: Model Architecture:
+GINNet(
+  (convs): ModuleList(
+    (0): GINConv(nn=Linear(in_features=384, out_features=64, bias=True))
+    (1): GINConv(nn=Linear(in_features=64, out_features=2, bias=True))
+  )
+)
+2026-01-29 10:45:56.056: Layer: convs.0.nn.weight | Size: torch.Size([64, 384]) | Requires Grad: True
+2026-01-29 10:45:56.056: Layer: convs.0.nn.bias | Size: torch.Size([64]) | Requires Grad: True
+2026-01-29 10:45:56.056: Layer: convs.1.nn.weight | Size: torch.Size([2, 64]) | Requires Grad: True
+2026-01-29 10:45:56.056: Layer: convs.1.nn.bias | Size: torch.Size([2]) | Requires Grad: True
+2026-01-29 10:45:56.056: Model is in training mode: True
+2026-01-29 10:45:56.056: Model is on device: cuda:1
+2026-01-29 10:45:56.210: After edge deletion. train graph  #.Nodes: 27280.000000, #.Edges: 23313.000000
+2026-01-29 10:45:56.211: After edge deletion. train data  #.Nodes: 34101.000000, #.Edges: 69276.000000
+2026-01-29 10:45:56.211: save_train_data ./data/Retrain/processed/theia/train_data
+2026-01-29 10:45:56.436: graph partitioning
+2026-01-29 10:45:56.745: Partition cost 0.3091714382171631 seconds.
+2026-01-29 10:45:56.746: save_community_data ./data/Retrain/processed/theia/community_random_1_0
+2026-01-29 10:45:56.746: <unlearning.unlearning_methods.SGEraser.partition.GraphPartition object at 0x7f109c8b5e80>
+2026-01-29 10:45:56.916: load_shard_data ./data/Retrain/processed/theia/shard_data_random_1_0.005_0
+2026-01-29 10:45:56.982: load_saved_data ./data/Retrain/processed/theia/train_data
+2026-01-29 10:45:57.047: {0: Data(x=[34101, 384], edge_index=[2, 69276], y=[34101], train_mask=[34101], test_mask=[34101])}
+2026-01-29 10:45:57.047: training target models
+2026-01-29 10:45:57.048: training target models, run 0, shard 0
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   1%|          | 1/100 [00:00<00:27,  3.55epoch/s]2026-01-29 10:45:57.380: Epoch: 010 | F1 Score: 0.3299 | Loss: 2.3466
+2026-01-29 10:45:57.413: Epoch: 020 | F1 Score: 0.6652 | Loss: 4.0587
+2026-01-29 10:45:57.445: Epoch: 030 | F1 Score: 0.3363 | Loss: 3.5294
+BaseTraining:  31%|███       | 31/100 [00:00<00:00, 103.15epoch/s]2026-01-29 10:45:57.482: Epoch: 040 | F1 Score: 0.5216 | Loss: 1.5522
+2026-01-29 10:45:57.522: Epoch: 050 | F1 Score: 0.5097 | Loss: 0.7898
+BaseTraining:  59%|█████▉    | 59/100 [00:00<00:00, 159.22epoch/s]2026-01-29 10:45:57.562: Epoch: 060 | F1 Score: 0.4999 | Loss: 0.8080
+2026-01-29 10:45:57.600: Epoch: 070 | F1 Score: 0.3287 | Loss: 0.7076
+2026-01-29 10:45:57.637: Epoch: 080 | F1 Score: 0.3296 | Loss: 0.7046
+BaseTraining:  85%|████████▌ | 85/100 [00:00<00:00, 190.25epoch/s]2026-01-29 10:45:57.671: Epoch: 090 | F1 Score: 0.3296 | Loss: 0.7025
+2026-01-29 10:45:57.703: Epoch: 100 | F1 Score: 0.3329 | Loss: 0.7001
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 156.87epoch/s]2026-01-29 10:45:57.703: Average training time per epoch: 0.0057s
+2026-01-29 10:45:57.704: saving model ./data/Retrain/theia/GIN_random_1_0.005_0_0_0
+2026-01-29 10:45:57.705: save_target_model ./data/Retrain/theia/GIN_random_1_0.005_0_0_0
+2026-01-29 10:45:57.705: aggregating submodels
+2026-01-29 10:45:57.705: Attention Aggregator initialized on device: cuda
+2026-01-29 10:45:57.709: Saving posteriors and node features.
+2026-01-29 10:45:57.709: save_posteriors ./data/Retrain/analysis_data/posteriors/theia/GIN_random_1_0.005_0
+2026-01-29 10:45:57.854: Attention Aggregation Epoch [10/50], Loss: 0.1812
+2026-01-29 10:45:57.870: Attention Aggregation Epoch [20/50], Loss: 0.1607
+2026-01-29 10:45:57.886: Attention Aggregation Epoch [30/50], Loss: 0.1601
+2026-01-29 10:45:57.902: Attention Aggregation Epoch [40/50], Loss: 0.1588
+2026-01-29 10:45:57.918: Attention Aggregation Epoch [50/50], Loss: 0.1585
+2026-01-29 10:45:57.927: Attention-based Aggregation Results - Metric: 0.6763, Time: 0.22s
+2026-01-29 10:45:57.927: Attention Weights Stats - Mean: 1.0000, Std: 0.0000
+2026-01-29 10:45:57.927: Final Test F1: 0.6762937985632606
+2026-01-29 10:45:57.927: load_shard_data ./data/Retrain/processed/theia/shard_data_random_1_0.005_0
+2026-01-29 10:45:57.995: load_saved_data ./data/Retrain/processed/theia/train_data
+2026-01-29 10:45:58.069: load_train_graph ./data/Retrain/processed/theia/train_graph
+2026-01-29 10:45:58.107: load_train_test_split ./data/processed/transductive/theia0.8_0_0.2.pkl
+2026-01-29 10:45:58.184: aggregating submodels
+2026-01-29 10:45:58.184: Attention Aggregator initialized on device: cuda
+2026-01-29 10:45:58.268: Saving posteriors and node features.
+2026-01-29 10:45:58.268: save_posteriors ./data/Retrain/analysis_data/posteriors/theia/GIN_random_1_0.005_0
+2026-01-29 10:45:58.290: Attention Aggregation Epoch [10/50], Loss: 0.1764
+2026-01-29 10:45:58.306: Attention Aggregation Epoch [20/50], Loss: 0.1640
+2026-01-29 10:45:58.321: Attention Aggregation Epoch [30/50], Loss: 0.1594
+2026-01-29 10:45:58.337: Attention Aggregation Epoch [40/50], Loss: 0.1589
+2026-01-29 10:45:58.352: Attention Aggregation Epoch [50/50], Loss: 0.1586
+2026-01-29 10:45:58.356: Attention-based Aggregation Results - Metric: 0.6760, Time: 0.09s
+2026-01-29 10:45:58.356: Attention Weights Stats - Mean: 1.0000, Std: 0.0000
+2026-01-29 10:45:58.356: Final Test F1: 0.676000586424278
+2026-01-29 10:45:58.356: Run 0 - F1 score before unlearning: 0.6760
+2026-01-29 10:45:58.486: Data(x=[33831, 384], edge_index=[2, 68480], y=[33831], train_mask=[33831], test_mask=[33831], train_edge_index=[2, 68476], test_edge_index=[2, 2220])
+2026-01-29 10:45:58.486: saving unlearned data ./data/Retrain/processed/theia/unlearned_0.1_train_graph
+2026-01-29 10:45:58.595: saving unlearned data ./data/Retrain/processed/theia/unlearned_0.1_train_data
+2026-01-29 10:45:58.732: saving unlearned data ./data/Retrain/processed/theia/unlearned_0.1_shard_data
+2026-01-29 10:45:58.866: training target models, shard 0
+
+unlearned train data: Data(x=[33831, 384], edge_index=[2, 68480], y=[33831], train_mask=[33831], test_mask=[33831], train_edge_index=[2, 68476], test_edge_index=[2, 2220])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   1%|          | 1/100 [00:00<00:10,  9.19epoch/s]BaseTraining:   3%|▎         | 3/100 [00:00<00:07, 12.66epoch/s]BaseTraining:   5%|▌         | 5/100 [00:00<00:06, 14.87epoch/s]BaseTraining:   7%|▋         | 7/100 [00:00<00:05, 16.49epoch/s]BaseTraining:   9%|▉         | 9/100 [00:00<00:05, 17.45epoch/s]2026-01-29 10:45:59.542: Epoch: 010 | F1 Score: 0.6912 | Loss: 4.5631
+BaseTraining:  11%|█         | 11/100 [00:00<00:05, 15.26epoch/s]BaseTraining:  13%|█▎        | 13/100 [00:00<00:05, 16.31epoch/s]BaseTraining:  16%|█▌        | 16/100 [00:00<00:04, 17.39epoch/s]BaseTraining:  18%|█▊        | 18/100 [00:01<00:04, 17.97epoch/s]2026-01-29 10:46:00.123: Epoch: 020 | F1 Score: 0.6817 | Loss: 1.8132
+BaseTraining:  20%|██        | 20/100 [00:01<00:05, 15.77epoch/s]BaseTraining:  22%|██▏       | 22/100 [00:01<00:04, 16.17epoch/s]BaseTraining:  24%|██▍       | 24/100 [00:01<00:04, 16.72epoch/s]BaseTraining:  26%|██▌       | 26/100 [00:01<00:04, 16.86epoch/s]BaseTraining:  28%|██▊       | 28/100 [00:01<00:04, 17.27epoch/s]2026-01-29 10:46:00.738: Epoch: 030 | F1 Score: 0.6734 | Loss: 1.2195
+BaseTraining:  30%|███       | 30/100 [00:01<00:04, 15.38epoch/s]BaseTraining:  32%|███▏      | 32/100 [00:01<00:04, 16.36epoch/s]BaseTraining:  34%|███▍      | 34/100 [00:02<00:04, 15.81epoch/s]BaseTraining:  37%|███▋      | 37/100 [00:02<00:03, 17.00epoch/s]BaseTraining:  39%|███▉      | 39/100 [00:02<00:03, 17.64epoch/s]2026-01-29 10:46:01.343: Epoch: 040 | F1 Score: 0.6748 | Loss: 0.8976
+BaseTraining:  41%|████      | 41/100 [00:02<00:03, 15.76epoch/s]BaseTraining:  44%|████▍     | 44/100 [00:02<00:03, 17.18epoch/s]BaseTraining:  46%|████▌     | 46/100 [00:02<00:03, 17.65epoch/s]BaseTraining:  48%|████▊     | 48/100 [00:02<00:02, 17.34epoch/s]2026-01-29 10:46:01.924: Epoch: 050 | F1 Score: 0.6836 | Loss: 0.7107
+BaseTraining:  50%|█████     | 50/100 [00:03<00:03, 15.91epoch/s]BaseTraining:  52%|█████▏    | 52/100 [00:03<00:02, 16.51epoch/s]BaseTraining:  54%|█████▍    | 54/100 [00:03<00:02, 17.04epoch/s]BaseTraining:  56%|█████▌    | 56/100 [00:03<00:02, 17.37epoch/s]BaseTraining:  58%|█████▊    | 58/100 [00:03<00:02, 17.29epoch/s]2026-01-29 10:46:02.530: Epoch: 060 | F1 Score: 0.6842 | Loss: 0.6646
+BaseTraining:  60%|██████    | 60/100 [00:03<00:02, 15.49epoch/s]BaseTraining:  62%|██████▏   | 62/100 [00:03<00:02, 16.11epoch/s]BaseTraining:  64%|██████▍   | 64/100 [00:03<00:02, 16.36epoch/s]BaseTraining:  66%|██████▌   | 66/100 [00:03<00:01, 17.00epoch/s]BaseTraining:  68%|██████▊   | 68/100 [00:04<00:01, 16.34epoch/s]2026-01-29 10:46:03.165: Epoch: 070 | F1 Score: 0.6890 | Loss: 0.6714
+BaseTraining:  70%|███████   | 70/100 [00:04<00:02, 14.82epoch/s]BaseTraining:  72%|███████▏  | 72/100 [00:04<00:01, 14.86epoch/s]BaseTraining:  75%|███████▌  | 75/100 [00:04<00:01, 17.29epoch/s]BaseTraining:  78%|███████▊  | 78/100 [00:04<00:01, 19.24epoch/s]2026-01-29 10:46:03.675: Epoch: 080 | F1 Score: 0.6923 | Loss: 0.6657
+BaseTraining:  80%|████████  | 80/100 [00:04<00:01, 18.40epoch/s]BaseTraining:  83%|████████▎ | 83/100 [00:04<00:00, 20.13epoch/s]BaseTraining:  86%|████████▌ | 86/100 [00:05<00:00, 21.32epoch/s]BaseTraining:  89%|████████▉ | 89/100 [00:05<00:00, 21.82epoch/s]2026-01-29 10:46:04.135: Epoch: 090 | F1 Score: 0.6885 | Loss: 0.6555
+BaseTraining:  92%|█████████▏| 92/100 [00:05<00:00, 20.51epoch/s]BaseTraining:  95%|█████████▌| 95/100 [00:05<00:00, 21.23epoch/s]BaseTraining:  98%|█████████▊| 98/100 [00:05<00:00, 21.94epoch/s]2026-01-29 10:46:04.600: Epoch: 100 | F1 Score: 0.6911 | Loss: 0.6604
+BaseTraining: 100%|██████████| 100/100 [00:05<00:00, 17.44epoch/s]2026-01-29 10:46:04.600: Average training time per epoch: 0.0523s
+2026-01-29 10:46:04.601: saving model ./data/Retrain/theia/GIN_random_1_0.005_0_0_0_270_unlearned
+2026-01-29 10:46:04.602: save_target_model ./data/Retrain/theia/GIN_random_1_0.005_0_0_0_270_unlearned
+2026-01-29 10:46:04.602: aggregating submodels
+2026-01-29 10:46:04.602: Attention Aggregator initialized on device: cuda
+2026-01-29 10:46:04.636: Saving posteriors and node features.
+2026-01-29 10:46:04.636: save_posteriors ./data/Retrain/analysis_data/posteriors/theia/GIN_random_1_0.005_0
+2026-01-29 10:46:04.659: Attention Aggregation Epoch [10/50], Loss: 0.1630
+2026-01-29 10:46:04.675: Attention Aggregation Epoch [20/50], Loss: 0.1585
+2026-01-29 10:46:04.691: Attention Aggregation Epoch [30/50], Loss: 0.1564
+2026-01-29 10:46:04.706: Attention Aggregation Epoch [40/50], Loss: 0.1564
+2026-01-29 10:46:04.722: Attention Aggregation Epoch [50/50], Loss: 0.1564
+2026-01-29 10:46:04.725: Attention-based Aggregation Results - Metric: 0.6921, Time: 0.09s
+2026-01-29 10:46:04.726: Attention Weights Stats - Mean: 1.0000, Std: 0.0000
+2026-01-29 10:46:04.726: Final Test F1: 0.6921272540683184
+2026-01-29 10:46:04.737: unlearning_time:6.38086462020874
+2026-01-29 10:46:04.737: start cal AUC
+2026-01-29 10:46:04.737: loading unlearned data from ./data/Retrain/processed/theia/unlearned_0.1_train_data
+2026-01-29 10:46:04.784: aggregating submodels
+
+MIA Progress:   0%|          | 0/100 [00:00<?, ?it/s]MIA Progress:   1%|          | 1/100 [00:00<00:10,  9.65it/s]MIA Progress:   2%|▏         | 2/100 [00:00<00:11,  8.82it/s]MIA Progress:   3%|▎         | 3/100 [00:00<00:11,  8.35it/s]MIA Progress:   4%|▍         | 4/100 [00:00<00:13,  7.26it/s]MIA Progress:   5%|▌         | 5/100 [00:00<00:14,  6.75it/s]MIA Progress:   6%|▌         | 6/100 [00:00<00:14,  6.57it/s]MIA Progress:   7%|▋         | 7/100 [00:01<00:14,  6.44it/s]MIA Progress:   8%|▊         | 8/100 [00:01<00:14,  6.30it/s]MIA Progress:   9%|▉         | 9/100 [00:01<00:14,  6.25it/s]MIA Progress:  10%|█         | 10/100 [00:01<00:14,  6.20it/s]MIA Progress:  11%|█         | 11/100 [00:01<00:14,  6.17it/s]MIA Progress:  12%|█▏        | 12/100 [00:01<00:14,  6.18it/s]MIA Progress:  13%|█▎        | 13/100 [00:01<00:14,  6.16it/s]MIA Progress:  14%|█▍        | 14/100 [00:02<00:13,  6.16it/s]MIA Progress:  15%|█▌        | 15/100 [00:02<00:13,  6.16it/s]MIA Progress:  16%|█▌        | 16/100 [00:02<00:13,  6.13it/s]MIA Progress:  17%|█▋        | 17/100 [00:02<00:13,  6.13it/s]MIA Progress:  18%|█▊        | 18/100 [00:02<00:13,  6.14it/s]MIA Progress:  19%|█▉        | 19/100 [00:02<00:13,  6.13it/s]MIA Progress:  20%|██        | 20/100 [00:03<00:13,  6.10it/s]MIA Progress:  21%|██        | 21/100 [00:03<00:12,  6.10it/s]MIA Progress:  22%|██▏       | 22/100 [00:03<00:12,  6.08it/s]MIA Progress:  23%|██▎       | 23/100 [00:03<00:12,  6.09it/s]MIA Progress:  24%|██▍       | 24/100 [00:03<00:12,  6.06it/s]MIA Progress:  25%|██▌       | 25/100 [00:03<00:12,  6.08it/s]MIA Progress:  26%|██▌       | 26/100 [00:04<00:12,  6.09it/s]MIA Progress:  27%|██▋       | 27/100 [00:04<00:11,  6.12it/s]MIA Progress:  28%|██▊       | 28/100 [00:04<00:11,  6.12it/s]MIA Progress:  29%|██▉       | 29/100 [00:04<00:11,  6.13it/s]MIA Progress:  30%|███       | 30/100 [00:04<00:11,  6.15it/s]MIA Progress:  31%|███       | 31/100 [00:04<00:11,  6.14it/s]MIA Progress:  32%|███▏      | 32/100 [00:05<00:11,  6.13it/s]MIA Progress:  33%|███▎      | 33/100 [00:05<00:10,  6.15it/s]MIA Progress:  34%|███▍      | 34/100 [00:05<00:10,  6.13it/s]MIA Progress:  35%|███▌      | 35/100 [00:05<00:10,  6.12it/s]MIA Progress:  36%|███▌      | 36/100 [00:05<00:10,  6.07it/s]MIA Progress:  37%|███▋      | 37/100 [00:05<00:10,  6.06it/s]MIA Progress:  38%|███▊      | 38/100 [00:06<00:10,  6.04it/s]MIA Progress:  39%|███▉      | 39/100 [00:06<00:10,  6.05it/s]MIA Progress:  40%|████      | 40/100 [00:06<00:09,  6.06it/s]MIA Progress:  41%|████      | 41/100 [00:06<00:09,  6.08it/s]MIA Progress:  42%|████▏     | 42/100 [00:06<00:09,  6.05it/s]MIA Progress:  43%|████▎     | 43/100 [00:06<00:09,  6.08it/s]MIA Progress:  44%|████▍     | 44/100 [00:07<00:09,  6.10it/s]MIA Progress:  45%|████▌     | 45/100 [00:07<00:09,  6.09it/s]MIA Progress:  46%|████▌     | 46/100 [00:07<00:08,  6.09it/s]MIA Progress:  47%|████▋     | 47/100 [00:07<00:08,  6.09it/s]MIA Progress:  48%|████▊     | 48/100 [00:07<00:08,  6.12it/s]MIA Progress:  49%|████▉     | 49/100 [00:07<00:08,  6.13it/s]MIA Progress:  50%|█████     | 50/100 [00:08<00:08,  6.11it/s]MIA Progress:  51%|█████     | 51/100 [00:08<00:07,  6.14it/s]MIA Progress:  52%|█████▏    | 52/100 [00:08<00:07,  6.11it/s]MIA Progress:  53%|█████▎    | 53/100 [00:08<00:07,  6.11it/s]MIA Progress:  54%|█████▍    | 54/100 [00:08<00:07,  6.13it/s]MIA Progress:  55%|█████▌    | 55/100 [00:08<00:07,  6.14it/s]MIA Progress:  56%|█████▌    | 56/100 [00:09<00:07,  6.17it/s]MIA Progress:  57%|█████▋    | 57/100 [00:09<00:07,  6.01it/s]MIA Progress:  58%|█████▊    | 58/100 [00:09<00:07,  6.00it/s]MIA Progress:  59%|█████▉    | 59/100 [00:09<00:06,  6.03it/s]MIA Progress:  60%|██████    | 60/100 [00:09<00:06,  6.03it/s]MIA Progress:  61%|██████    | 61/100 [00:09<00:06,  6.07it/s]MIA Progress:  62%|██████▏   | 62/100 [00:10<00:06,  6.11it/s]MIA Progress:  63%|██████▎   | 63/100 [00:10<00:06,  6.13it/s]MIA Progress:  64%|██████▍   | 64/100 [00:10<00:05,  6.15it/s]MIA Progress:  65%|██████▌   | 65/100 [00:10<00:05,  6.18it/s]MIA Progress:  66%|██████▌   | 66/100 [00:10<00:05,  6.17it/s]MIA Progress:  67%|██████▋   | 67/100 [00:10<00:05,  6.17it/s]MIA Progress:  68%|██████▊   | 68/100 [00:10<00:05,  6.17it/s]MIA Progress:  69%|██████▉   | 69/100 [00:11<00:05,  6.18it/s]MIA Progress:  70%|███████   | 70/100 [00:11<00:04,  6.19it/s]MIA Progress:  71%|███████   | 71/100 [00:11<00:04,  6.20it/s]MIA Progress:  72%|███████▏  | 72/100 [00:11<00:04,  6.18it/s]MIA Progress:  73%|███████▎  | 73/100 [00:11<00:04,  6.18it/s]MIA Progress:  74%|███████▍  | 74/100 [00:11<00:04,  6.18it/s]MIA Progress:  75%|███████▌  | 75/100 [00:12<00:04,  6.18it/s]MIA Progress:  76%|███████▌  | 76/100 [00:12<00:03,  6.16it/s]MIA Progress:  77%|███████▋  | 77/100 [00:12<00:03,  6.14it/s]MIA Progress:  78%|███████▊  | 78/100 [00:12<00:03,  6.12it/s]MIA Progress:  79%|███████▉  | 79/100 [00:12<00:03,  6.14it/s]MIA Progress:  80%|████████  | 80/100 [00:12<00:03,  6.16it/s]MIA Progress:  81%|████████  | 81/100 [00:13<00:03,  6.18it/s]MIA Progress:  82%|████████▏ | 82/100 [00:13<00:02,  6.19it/s]MIA Progress:  83%|████████▎ | 83/100 [00:13<00:02,  6.18it/s]MIA Progress:  84%|████████▍ | 84/100 [00:13<00:02,  6.19it/s]MIA Progress:  85%|████████▌ | 85/100 [00:13<00:02,  6.18it/s]MIA Progress:  86%|████████▌ | 86/100 [00:13<00:02,  6.20it/s]MIA Progress:  87%|████████▋ | 87/100 [00:14<00:02,  6.21it/s]MIA Progress:  88%|████████▊ | 88/100 [00:14<00:01,  6.22it/s]MIA Progress:  89%|████████▉ | 89/100 [00:14<00:01,  6.21it/s]MIA Progress:  90%|█████████ | 90/100 [00:14<00:01,  6.20it/s]MIA Progress:  91%|█████████ | 91/100 [00:14<00:01,  6.20it/s]MIA Progress:  92%|█████████▏| 92/100 [00:14<00:01,  6.20it/s]MIA Progress:  93%|█████████▎| 93/100 [00:15<00:01,  6.20it/s]MIA Progress:  94%|█████████▍| 94/100 [00:15<00:00,  6.17it/s]MIA Progress:  95%|█████████▌| 95/100 [00:15<00:00,  6.24it/s]MIA Progress:  96%|█████████▌| 96/100 [00:15<00:00,  6.22it/s]MIA Progress:  97%|█████████▋| 97/100 [00:15<00:00,  6.17it/s]MIA Progress:  98%|█████████▊| 98/100 [00:15<00:00,  6.13it/s]MIA Progress:  99%|█████████▉| 99/100 [00:16<00:00,  6.02it/s]MIA Progress: 100%|██████████| 100/100 [00:16<00:00,  6.14it/s]MIA Progress: 100%|██████████| 100/100 [00:16<00:00,  6.18it/s]2026-01-29 10:46:20.965: loading unlearned data from ./data/Retrain/processed/theia/unlearned_0.1_train_data
+2026-01-29 10:46:21.038: aggregating submodels
+
+MIA Progress:   0%|          | 0/100 [00:00<?, ?it/s]MIA Progress:   1%|          | 1/100 [00:00<00:17,  5.67it/s]MIA Progress:   2%|▏         | 2/100 [00:00<00:16,  5.99it/s]MIA Progress:   3%|▎         | 3/100 [00:00<00:15,  6.09it/s]MIA Progress:   4%|▍         | 4/100 [00:00<00:15,  6.14it/s]MIA Progress:   5%|▌         | 5/100 [00:00<00:15,  6.18it/s]MIA Progress:   6%|▌         | 6/100 [00:00<00:15,  6.18it/s]MIA Progress:   7%|▋         | 7/100 [00:01<00:15,  6.15it/s]MIA Progress:   8%|▊         | 8/100 [00:01<00:15,  6.09it/s]MIA Progress:   9%|▉         | 9/100 [00:01<00:14,  6.12it/s]MIA Progress:  10%|█         | 10/100 [00:01<00:14,  6.01it/s]MIA Progress:  11%|█         | 11/100 [00:01<00:15,  5.70it/s]MIA Progress:  12%|█▏        | 12/100 [00:02<00:16,  5.21it/s]MIA Progress:  13%|█▎        | 13/100 [00:02<00:16,  5.25it/s]MIA Progress:  14%|█▍        | 14/100 [00:02<00:17,  4.85it/s]MIA Progress:  15%|█▌        | 15/100 [00:02<00:17,  4.95it/s]MIA Progress:  16%|█▌        | 16/100 [00:02<00:16,  5.07it/s]MIA Progress:  17%|█▋        | 17/100 [00:03<00:15,  5.23it/s]MIA Progress:  18%|█▊        | 18/100 [00:03<00:15,  5.39it/s]MIA Progress:  19%|█▉        | 19/100 [00:03<00:14,  5.52it/s]MIA Progress:  20%|██        | 20/100 [00:03<00:14,  5.62it/s]MIA Progress:  21%|██        | 21/100 [00:03<00:13,  5.68it/s]MIA Progress:  22%|██▏       | 22/100 [00:03<00:13,  5.72it/s]MIA Progress:  23%|██▎       | 23/100 [00:04<00:15,  4.99it/s]MIA Progress:  24%|██▍       | 24/100 [00:04<00:16,  4.47it/s]MIA Progress:  25%|██▌       | 25/100 [00:04<00:16,  4.50it/s]MIA Progress:  26%|██▌       | 26/100 [00:04<00:16,  4.53it/s]MIA Progress:  27%|██▋       | 27/100 [00:05<00:15,  4.75it/s]MIA Progress:  28%|██▊       | 28/100 [00:05<00:14,  4.89it/s]MIA Progress:  29%|██▉       | 29/100 [00:05<00:13,  5.20it/s]MIA Progress:  30%|███       | 30/100 [00:05<00:12,  5.44it/s]MIA Progress:  31%|███       | 31/100 [00:05<00:12,  5.63it/s]MIA Progress:  32%|███▏      | 32/100 [00:05<00:11,  5.81it/s]MIA Progress:  33%|███▎      | 33/100 [00:06<00:11,  5.95it/s]MIA Progress:  34%|███▍      | 34/100 [00:06<00:10,  6.04it/s]MIA Progress:  35%|███▌      | 35/100 [00:06<00:10,  6.09it/s]MIA Progress:  36%|███▌      | 36/100 [00:06<00:10,  6.14it/s]MIA Progress:  37%|███▋      | 37/100 [00:06<00:10,  6.16it/s]MIA Progress:  38%|███▊      | 38/100 [00:06<00:10,  6.20it/s]MIA Progress:  39%|███▉      | 39/100 [00:07<00:09,  6.20it/s]MIA Progress:  40%|████      | 40/100 [00:07<00:09,  6.19it/s]MIA Progress:  41%|████      | 41/100 [00:07<00:09,  6.21it/s]MIA Progress:  42%|████▏     | 42/100 [00:07<00:09,  6.19it/s]MIA Progress:  43%|████▎     | 43/100 [00:07<00:09,  6.22it/s]MIA Progress:  44%|████▍     | 44/100 [00:07<00:08,  6.23it/s]MIA Progress:  45%|████▌     | 45/100 [00:08<00:08,  6.23it/s]MIA Progress:  46%|████▌     | 46/100 [00:08<00:08,  6.23it/s]MIA Progress:  47%|████▋     | 47/100 [00:08<00:08,  6.23it/s]MIA Progress:  48%|████▊     | 48/100 [00:08<00:08,  6.24it/s]MIA Progress:  49%|████▉     | 49/100 [00:08<00:08,  6.09it/s]MIA Progress:  50%|█████     | 50/100 [00:08<00:08,  6.00it/s]MIA Progress:  51%|█████     | 51/100 [00:08<00:08,  5.95it/s]MIA Progress:  52%|█████▏    | 52/100 [00:09<00:08,  5.90it/s]MIA Progress:  53%|█████▎    | 53/100 [00:09<00:07,  5.89it/s]MIA Progress:  54%|█████▍    | 54/100 [00:09<00:07,  5.86it/s]MIA Progress:  55%|█████▌    | 55/100 [00:09<00:07,  5.86it/s]MIA Progress:  56%|█████▌    | 56/100 [00:09<00:07,  5.84it/s]MIA Progress:  57%|█████▋    | 57/100 [00:10<00:07,  5.83it/s]MIA Progress:  58%|█████▊    | 58/100 [00:10<00:07,  5.83it/s]MIA Progress:  59%|█████▉    | 59/100 [00:10<00:07,  5.83it/s]MIA Progress:  60%|██████    | 60/100 [00:10<00:06,  5.84it/s]MIA Progress:  61%|██████    | 61/100 [00:10<00:06,  5.84it/s]MIA Progress:  62%|██████▏   | 62/100 [00:10<00:06,  5.84it/s]MIA Progress:  63%|██████▎   | 63/100 [00:11<00:06,  5.85it/s]MIA Progress:  64%|██████▍   | 64/100 [00:11<00:06,  5.79it/s]MIA Progress:  65%|██████▌   | 65/100 [00:11<00:06,  5.77it/s]MIA Progress:  66%|██████▌   | 66/100 [00:11<00:05,  5.76it/s]MIA Progress:  67%|██████▋   | 67/100 [00:11<00:05,  5.79it/s]MIA Progress:  68%|██████▊   | 68/100 [00:11<00:05,  5.77it/s]MIA Progress:  69%|██████▉   | 69/100 [00:12<00:05,  5.78it/s]MIA Progress:  70%|███████   | 70/100 [00:12<00:05,  5.81it/s]MIA Progress:  71%|███████   | 71/100 [00:12<00:04,  5.82it/s]MIA Progress:  72%|███████▏  | 72/100 [00:12<00:04,  5.83it/s]MIA Progress:  73%|███████▎  | 73/100 [00:12<00:04,  5.83it/s]MIA Progress:  74%|███████▍  | 74/100 [00:12<00:04,  5.84it/s]MIA Progress:  75%|███████▌  | 75/100 [00:13<00:04,  5.84it/s]MIA Progress:  76%|███████▌  | 76/100 [00:13<00:04,  5.84it/s]MIA Progress:  77%|███████▋  | 77/100 [00:13<00:03,  5.86it/s]MIA Progress:  78%|███████▊  | 78/100 [00:13<00:03,  5.85it/s]MIA Progress:  79%|███████▉  | 79/100 [00:13<00:03,  5.85it/s]MIA Progress:  80%|████████  | 80/100 [00:13<00:03,  5.85it/s]MIA Progress:  81%|████████  | 81/100 [00:14<00:03,  5.86it/s]MIA Progress:  82%|████████▏ | 82/100 [00:14<00:03,  5.87it/s]MIA Progress:  83%|████████▎ | 83/100 [00:14<00:02,  5.85it/s]MIA Progress:  84%|████████▍ | 84/100 [00:14<00:02,  5.87it/s]MIA Progress:  85%|████████▌ | 85/100 [00:14<00:02,  5.87it/s]MIA Progress:  86%|████████▌ | 86/100 [00:15<00:02,  5.85it/s]MIA Progress:  87%|████████▋ | 87/100 [00:15<00:02,  5.85it/s]MIA Progress:  88%|████████▊ | 88/100 [00:15<00:02,  5.84it/s]MIA Progress:  89%|████████▉ | 89/100 [00:15<00:01,  5.84it/s]MIA Progress:  90%|█████████ | 90/100 [00:15<00:01,  5.84it/s]MIA Progress:  91%|█████████ | 91/100 [00:15<00:01,  5.84it/s]MIA Progress:  92%|█████████▏| 92/100 [00:16<00:01,  5.85it/s]MIA Progress:  93%|█████████▎| 93/100 [00:16<00:01,  5.87it/s]MIA Progress:  94%|█████████▍| 94/100 [00:16<00:01,  5.87it/s]MIA Progress:  95%|█████████▌| 95/100 [00:16<00:00,  5.86it/s]MIA Progress:  96%|█████████▌| 96/100 [00:16<00:00,  5.84it/s]MIA Progress:  97%|█████████▋| 97/100 [00:16<00:00,  5.83it/s]MIA Progress:  98%|█████████▊| 98/100 [00:17<00:00,  5.81it/s]MIA Progress:  99%|█████████▉| 99/100 [00:17<00:00,  5.87it/s]MIA Progress: 100%|██████████| 100/100 [00:17<00:00,  5.86it/s]MIA Progress: 100%|██████████| 100/100 [00:17<00:00,  5.75it/s]2026-01-29 10:46:38.443: Directly calculate the attack AUC
+2026-01-29 10:46:38.446: Attack_Model_B AUC: 0.48429999999999995 | Attack_Model_C AUC: 0
+2026-01-29 10:46:38.447: [34mPerformance Metrics:
+ - Forgetting Rate: 0.0239 ± 0.0000
+ - Modularity: 0.0000 ± 0.0000
+ - Normalized Cut: 0.0000 ± 0.0000
+ - Balance: 0.0000 ± 0.0000
+ - Poison F1 Score: 0.0000 ± 0.0000
+ - Before Unlearn F1 Score: 0.6760 ± 0.0000
+ - Unlearn F1 Score: 0.6921 ± 0.0000
+ - Unlearn Acc for Graph Cls: 0.0000 ± 0.0000
+ - Average AUC Score: 0.4843 ± 0.0000
+ - Average Partition Time: 0.3092 ± 0.0000 seconds
+ - Average Training Time: 0.0066 ± 0.0000 seconds
+ - Average Unlearning Time: 6.3809 ± 0.0000 seconds[0m
+2026-01-29 10:46:38.447: [0.30917144]
+2026-01-29 10:46:38.447: [6.38086462]
+

@@ -1,0 +1,283 @@
+nohup: ignoring input
+2026-01-29 08:23:16.103: my pid: 2799407
+2026-01-29 08:23:16.104: {'Budget': 0.1,
+ 'GIF_exp': 'unlearning',
+ 'GIF_method': 'GIF',
+ 'GNN_layer': 3,
+ 'GPR': False,
+ 'GST_delta': 0.0001,
+ 'GUIDE_methods': 'SR',
+ 'GUIDE_repair_methods': 'MixUp',
+ 'J': 5,
+ 'L': 3,
+ 'M': 0.25,
+ 'Q': 4,
+ 'RW': 20,
+ 'XdegNorm': False,
+ 'Y_binary': '0',
+ 'add_self_loops': True,
+ 'aggregator': 'mean',
+ 'alpha': 0.5,
+ 'alpha1': 0.8,
+ 'alpha2': 0.5,
+ 'analysis_path': 'analysis',
+ 'approx': 'cg',
+ 'axis_num': 1,
+ 'balance_train': False,
+ 'base_model': 'GCN',
+ 'batch_size': 64,
+ 'c': 0.5,
+ 'c1': 1.0,
+ 'cal_mem': False,
+ 'checkpoint_dir': './data/GNNDelete/checkpoint_node',
+ 'compare_gnorm': False,
+ 'compare_guo': False,
+ 'compare_retrain': False,
+ 'cuda': 0,
+ 'damp': 0.0,
+ 'damping': 0.0,
+ 'dataset': 'null',
+ 'dataset_name': 'cora',
+ 'decay': 0.1,
+ 'del_only': False,
+ 'del_path_suffix': 'unlearning_data/',
+ 'del_postfix': '',
+ 'delta': 0.0001,
+ 'depth': 300,
+ 'df': 'out',
+ 'df_idx': 'none',
+ 'df_size': 0.5,
+ 'disp': 5,
+ 'display_step': 10,
+ 'downstream_task': 'node',
+ 'dropout_times': 2,
+ 'early_stop': True,
+ 'edge_idx_start': 0,
+ 'emb_dim': 32,
+ 'eps': 1.0,
+ 'eval_on_cpu': False,
+ 'exp': 'sequence',
+ 'featNorm': False,
+ 'feature': False,
+ 'feature_update': True,
+ 'file_name': 'unlearning_results',
+ 'fix_random_seed': False,
+ 'folds': 10,
+ 'gamma_2': 1.0,
+ 'gaussian_mean': 0.0,
+ 'gaussian_std': 0.0,
+ 'hidden': [],
+ 'hidden_dim': 64,
+ 'hop_neighbors': 20,
+ 'in_dim': 128,
+ 'is_balanced': False,
+ 'is_constrained': True,
+ 'is_gen_embedding': True,
+ 'is_partition': True,
+ 'is_prune': False,
+ 'is_split': True,
+ 'is_train_target_model': True,
+ 'is_transductive': True,
+ 'is_use_test_batch': False,
+ 'is_use_train_batch': False,
+ 'iteration': 100,
+ 'kappa': 0.01,
+ 'l': 0.25,
+ 'l2': 1e-05,
+ 'lam': 0.01,
+ 'lambda': 1.0,
+ 'lambda_edge_unlearn': 1.0,
+ 'loss_fct': 'mse_mean',
+ 'loss_type': 'both_layerwise',
+ 'lr': 0.005,
+ 'max_degree': False,
+ 'neg_sample_random': 'non_connected',
+ 'no_retrain': True,
+ 'noise_mode': 'data',
+ 'noise_ratio': 0.1,
+ 'num_batch_removes': 5,
+ 'num_epochs': 100,
+ 'num_opt_samples': 1000,
+ 'num_removes': 10,
+ 'num_runs': 1,
+ 'num_shards': 1,
+ 'num_threads': 1,
+ 'num_unlearned_nodes': 270,
+ 'opt_decay': 0.0001,
+ 'opt_lr': 0.001,
+ 'opt_num_epochs': 20,
+ 'optimizer': 'Adam',
+ 'optuna': False,
+ 'out_dim': 64,
+ 'para1': 2.5,
+ 'para2': 0.01,
+ 'para3': 250,
+ 'para4': 0.1,
+ 'para5': 10,
+ 'parallel_unlearning': 1,
+ 'parameter_task': 'normal',
+ 'partition_method': 'random',
+ 'path': './data/ScaleGUN',
+ 'patience': 5,
+ 'poison': True,
+ 'ppr': False,
+ 'process': '',
+ 'prop_algo': 'MC',
+ 'prop_step': 3,
+ 'proportion_unlearned_edges': 0.1,
+ 'proportion_unlearned_edges_num': 0.0001,
+ 'proportion_unlearned_nodes': 0.1,
+ 'r': 0.5,
+ 'random_seed': 2024,
+ 'ratio_deleted_edges': 0,
+ 'regen_model': True,
+ 'removal_mode': 'node',
+ 'remove_guo': False,
+ 'repartition': False,
+ 'require_linear_span': True,
+ 'result_dir': './result/CGU',
+ 'retrain': False,
+ 'rm_disp_step': 1,
+ 'rmax': 0.0,
+ 'root_path': './',
+ 'scale': 1000000000,
+ 'shard_size_delta': 0.005,
+ 'sparsity_ratio': 0.1,
+ 'std': 0.01,
+ 'terminate_delta': 0,
+ 'test_batch': 5,
+ 'test_batch_size': 64,
+ 'test_freq': 10,
+ 'test_ratio': 0.2,
+ 'train_batch': 10,
+ 'train_mode': 'ovr',
+ 'train_ratio': 0.8,
+ 'train_sep': False,
+ 'trials': 3,
+ 'unlearn_feature_partial_ratio': 0.5,
+ 'unlearn_lr': 0.01,
+ 'unlearn_ratio': 0.1,
+ 'unlearn_task': 'node',
+ 'unlearn_trainer': 'BaseTrainer',
+ 'unlearning_epochs': 50,
+ 'unlearning_methods': 'Retrain',
+ 'unlearning_model': 'gnndelete_nodeemb',
+ 'use_adapt_gcs': False,
+ 'use_batch': False,
+ 'use_cross_entropy': False,
+ 'use_test_neighbors': True,
+ 'val_ratio': 0,
+ 'verbose': False,
+ 'wd': 0.0005,
+ 'weight_mode': 'test',
+ 'write': True,
+ 'x_iters': 3,
+ 'y_iters': 3}
+2026-01-29 08:23:16.194: Data already saved! ./data/processed/transductive/cora0.8_0_0.2.pkl
+2026-01-29 08:23:16.194: load_saved_data ./data/processed/transductive/cora0.8_0_0.2.pkl
+2026-01-29 08:23:16.213: load_saved_data ./data/processed/transductive/cora0.8_0_0.2dataset.pkl
+2026-01-29 08:23:16.415: Model Summary:
+2026-01-29 08:23:16.416: Total Parameters: 92,231
+2026-01-29 08:23:16.416: Trainable Parameters: 92,231
+2026-01-29 08:23:16.416: Model Architecture:
+GCNNet(
+  (convs): ModuleList(
+    (0): GCNConv(1433, 64)
+    (1): GCNConv(64, 7)
+  )
+)
+2026-01-29 08:23:16.416: Layer: convs.0.bias | Size: torch.Size([64]) | Requires Grad: True
+2026-01-29 08:23:16.416: Layer: convs.0.lin.weight | Size: torch.Size([64, 1433]) | Requires Grad: True
+2026-01-29 08:23:16.416: Layer: convs.1.bias | Size: torch.Size([7]) | Requires Grad: True
+2026-01-29 08:23:16.416: Layer: convs.1.lin.weight | Size: torch.Size([7, 64]) | Requires Grad: True
+2026-01-29 08:23:16.416: Model is in training mode: True
+2026-01-29 08:23:16.416: Model is on device: cuda:0
+2026-01-29 08:23:16.470: After edge deletion. train graph  #.Nodes: 2166.000000, #.Edges: 3397.000000
+2026-01-29 08:23:16.470: After edge deletion. train data  #.Nodes: 2708.000000, #.Edges: 10556.000000
+2026-01-29 08:23:16.471: save_train_data ./data/Retrain/processed/cora/train_data
+2026-01-29 08:23:16.514: graph partitioning
+2026-01-29 08:23:16.515: graph partition, method: random
+2026-01-29 08:23:16.515: Partition cost 0.00035262107849121094 seconds.
+2026-01-29 08:23:16.515: save_community_data ./data/Retrain/processed/cora/community_random_1_0
+2026-01-29 08:23:16.515: <unlearning.unlearning_methods.GraphEraser.partition.graph_partition.GraphPartition object at 0x7f4eeb308f10>
+2026-01-29 08:23:16.539: load_shard_data ./data/Retrain/processed/cora/shard_data_random_1_0.005_0
+2026-01-29 08:23:16.552: load_saved_data ./data/Retrain/processed/cora/train_data
+2026-01-29 08:23:16.564: {0: Data(x=[2708, 1433], edge_index=[2, 10556], y=[2708], train_mask=[2708], test_mask=[2708])}
+2026-01-29 08:23:16.564: training target models
+2026-01-29 08:23:16.564: training target models, run 0, shard 0
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]BaseTraining:   1%|          | 1/100 [00:00<00:29,  3.38epoch/s]2026-01-29 08:23:16.897: Epoch: 010 | F1 Score: 0.8487 | Loss: 0.9106
+2026-01-29 08:23:16.922: Epoch: 020 | F1 Score: 0.8893 | Loss: 0.3862
+2026-01-29 08:23:16.947: Epoch: 030 | F1 Score: 0.8930 | Loss: 0.2624
+2026-01-29 08:23:16.971: Epoch: 040 | F1 Score: 0.8930 | Loss: 0.2026
+BaseTraining:  41%|████      | 41/100 [00:00<00:00, 131.78epoch/s]2026-01-29 08:23:16.997: Epoch: 050 | F1 Score: 0.8985 | Loss: 0.1775
+2026-01-29 08:23:17.024: Epoch: 060 | F1 Score: 0.8930 | Loss: 0.1449
+2026-01-29 08:23:17.050: Epoch: 070 | F1 Score: 0.8838 | Loss: 0.1322
+2026-01-29 08:23:17.075: Epoch: 080 | F1 Score: 0.8801 | Loss: 0.1179
+BaseTraining:  80%|████████  | 80/100 [00:00<00:00, 212.15epoch/s]2026-01-29 08:23:17.104: Epoch: 090 | F1 Score: 0.8819 | Loss: 0.1057
+2026-01-29 08:23:17.130: Epoch: 100 | F1 Score: 0.8782 | Loss: 0.1043
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 180.30epoch/s]2026-01-29 08:23:17.130: Average training time per epoch: 0.0052s
+2026-01-29 08:23:17.131: saving model ./data/Retrain/cora/GCN_random_1_0.005_0_0_0
+2026-01-29 08:23:17.132: save_target_model ./data/Retrain/cora/GCN_random_1_0.005_0_0_0
+2026-01-29 08:23:17.132: aggregating submodels
+2026-01-29 08:23:17.135: Saving posteriors.
+2026-01-29 08:23:17.135: save_posteriors ./data/Retrain/analysis_data/posteriors/cora/GCN_random_1_0.005_0
+2026-01-29 08:23:17.160: Final Test F1: 0.8782287822878229
+2026-01-29 08:23:17.160: load_shard_data ./data/Retrain/processed/cora/shard_data_random_1_0.005_0
+2026-01-29 08:23:17.181: load_saved_data ./data/Retrain/processed/cora/train_data
+2026-01-29 08:23:17.195: load_train_graph ./data/Retrain/processed/cora/train_graph
+2026-01-29 08:23:17.200: load_train_test_split ./data/processed/transductive/cora0.8_0_0.2.pkl
+2026-01-29 08:23:17.215: aggregating submodels
+2026-01-29 08:23:17.259: Saving posteriors.
+2026-01-29 08:23:17.259: save_posteriors ./data/Retrain/analysis_data/posteriors/cora/GCN_random_1_0.005_0
+2026-01-29 08:23:17.261: Final Test F1: 0.8782287822878229
+2026-01-29 08:23:17.262: Run 0 - F1 score before unlearning: 0.8782
+2026-01-29 08:23:17.280: Data(x=[2438, 1433], edge_index=[2, 8662], y=[2438], train_mask=[2438], test_mask=[2438], train_edge_index=[2, 8660], test_edge_index=[2, 446])
+2026-01-29 08:23:17.281: saving unlearned data ./data/Retrain/processed/cora/unlearned_0.1_train_graph
+2026-01-29 08:23:17.295: saving unlearned data ./data/Retrain/processed/cora/unlearned_0.1_train_data
+2026-01-29 08:23:17.320: saving unlearned data ./data/Retrain/processed/cora/unlearned_0.1_shard_data
+2026-01-29 08:23:17.335: training target models, shard 0
+
+unlearned train data: Data(x=[2438, 1433], edge_index=[2, 8662], y=[2438], train_mask=[2438], test_mask=[2438], train_edge_index=[2, 8660], test_edge_index=[2, 446])
+BaseTraining:   0%|          | 0/100 [00:00<?, ?epoch/s]2026-01-29 08:23:17.441: Epoch: 010 | F1 Score: 0.8339 | Loss: 0.9244
+BaseTraining:  10%|█         | 10/100 [00:00<00:00, 96.02epoch/s]2026-01-29 08:23:17.503: Epoch: 020 | F1 Score: 0.8782 | Loss: 0.4049
+BaseTraining:  27%|██▋       | 27/100 [00:00<00:00, 136.47epoch/s]2026-01-29 08:23:17.566: Epoch: 030 | F1 Score: 0.8819 | Loss: 0.2562
+2026-01-29 08:23:17.628: Epoch: 040 | F1 Score: 0.8745 | Loss: 0.2020
+BaseTraining:  43%|████▎     | 43/100 [00:00<00:00, 146.25epoch/s]2026-01-29 08:23:17.689: Epoch: 050 | F1 Score: 0.8764 | Loss: 0.1681
+2026-01-29 08:23:17.752: Epoch: 060 | F1 Score: 0.8745 | Loss: 0.1376
+BaseTraining:  60%|██████    | 60/100 [00:00<00:00, 151.69epoch/s]2026-01-29 08:23:17.814: Epoch: 070 | F1 Score: 0.8672 | Loss: 0.1302
+BaseTraining:  77%|███████▋  | 77/100 [00:00<00:00, 155.35epoch/s]2026-01-29 08:23:17.881: Epoch: 080 | F1 Score: 0.8653 | Loss: 0.1134
+2026-01-29 08:23:17.945: Epoch: 090 | F1 Score: 0.8598 | Loss: 0.0992
+BaseTraining:  93%|█████████▎| 93/100 [00:00<00:00, 153.83epoch/s]2026-01-29 08:23:18.015: Epoch: 100 | F1 Score: 0.8598 | Loss: 0.0936
+BaseTraining: 100%|██████████| 100/100 [00:00<00:00, 147.47epoch/s]2026-01-29 08:23:18.015: Average training time per epoch: 0.0062s
+2026-01-29 08:23:18.016: saving model ./data/Retrain/cora/GCN_random_1_0.005_0_0_0_270_unlearned
+2026-01-29 08:23:18.017: save_target_model ./data/Retrain/cora/GCN_random_1_0.005_0_0_0_270_unlearned
+2026-01-29 08:23:18.017: aggregating submodels
+2026-01-29 08:23:18.024: Saving posteriors.
+2026-01-29 08:23:18.024: save_posteriors ./data/Retrain/analysis_data/posteriors/cora/GCN_random_1_0.005_0
+2026-01-29 08:23:18.027: Final Test F1: 0.8634686346863468
+2026-01-29 08:23:18.029: unlearning_time:0.7669205665588379
+2026-01-29 08:23:18.029: start cal AUC
+2026-01-29 08:23:18.029: loading unlearned data from ./data/Retrain/processed/cora/unlearned_0.1_train_data
+2026-01-29 08:23:18.048: aggregating submodels
+
+MIA Progress:   0%|          | 0/100 [00:00<?, ?it/s]MIA Progress:   5%|▌         | 5/100 [00:00<00:02, 44.82it/s]MIA Progress:  11%|█         | 11/100 [00:00<00:01, 50.99it/s]MIA Progress:  17%|█▋        | 17/100 [00:00<00:01, 52.30it/s]MIA Progress:  23%|██▎       | 23/100 [00:00<00:01, 53.62it/s]MIA Progress:  29%|██▉       | 29/100 [00:00<00:01, 54.37it/s]MIA Progress:  35%|███▌      | 35/100 [00:00<00:01, 54.90it/s]MIA Progress:  41%|████      | 41/100 [00:00<00:01, 55.09it/s]MIA Progress:  47%|████▋     | 47/100 [00:00<00:00, 54.95it/s]MIA Progress:  53%|█████▎    | 53/100 [00:00<00:00, 54.57it/s]MIA Progress:  59%|█████▉    | 59/100 [00:01<00:00, 53.96it/s]MIA Progress:  65%|██████▌   | 65/100 [00:01<00:00, 51.26it/s]MIA Progress:  71%|███████   | 71/100 [00:01<00:00, 50.53it/s]MIA Progress:  77%|███████▋  | 77/100 [00:01<00:00, 35.59it/s]MIA Progress:  83%|████████▎ | 83/100 [00:01<00:00, 39.59it/s]MIA Progress:  88%|████████▊ | 88/100 [00:01<00:00, 41.70it/s]MIA Progress:  94%|█████████▍| 94/100 [00:01<00:00, 43.97it/s]MIA Progress:  99%|█████████▉| 99/100 [00:02<00:00, 33.27it/s]MIA Progress: 100%|██████████| 100/100 [00:02<00:00, 44.59it/s]2026-01-29 08:23:20.292: loading unlearned data from ./data/Retrain/processed/cora/unlearned_0.1_train_data
+2026-01-29 08:23:20.304: aggregating submodels
+
+MIA Progress:   0%|          | 0/100 [00:00<?, ?it/s]MIA Progress:   5%|▌         | 5/100 [00:00<00:01, 48.76it/s]MIA Progress:  10%|█         | 10/100 [00:00<00:02, 44.32it/s]MIA Progress:  15%|█▌        | 15/100 [00:00<00:02, 30.24it/s]MIA Progress:  20%|██        | 20/100 [00:00<00:02, 35.51it/s]MIA Progress:  26%|██▌       | 26/100 [00:00<00:01, 41.76it/s]MIA Progress:  32%|███▏      | 32/100 [00:00<00:01, 46.18it/s]MIA Progress:  38%|███▊      | 38/100 [00:00<00:01, 49.27it/s]MIA Progress:  44%|████▍     | 44/100 [00:00<00:01, 51.51it/s]MIA Progress:  50%|█████     | 50/100 [00:01<00:00, 53.17it/s]MIA Progress:  56%|█████▌    | 56/100 [00:01<00:00, 52.28it/s]MIA Progress:  62%|██████▏   | 62/100 [00:01<00:00, 50.23it/s]MIA Progress:  68%|██████▊   | 68/100 [00:01<00:00, 49.86it/s]MIA Progress:  74%|███████▍  | 74/100 [00:01<00:00, 51.19it/s]MIA Progress:  80%|████████  | 80/100 [00:01<00:00, 52.09it/s]MIA Progress:  86%|████████▌ | 86/100 [00:01<00:00, 53.04it/s]MIA Progress:  92%|█████████▏| 92/100 [00:01<00:00, 53.80it/s]MIA Progress:  98%|█████████▊| 98/100 [00:02<00:00, 51.96it/s]MIA Progress: 100%|██████████| 100/100 [00:02<00:00, 48.51it/s]2026-01-29 08:23:22.371: Directly calculate the attack AUC
+2026-01-29 08:23:22.375: Attack_Model_B AUC: 0.5981 | Attack_Model_C AUC: 0
+2026-01-29 08:23:22.379: [34mPerformance Metrics:
+ - Forgetting Rate: -0.0168 ± 0.0000
+ - Modularity: 0.0000 ± 0.0000
+ - Normalized Cut: 0.0000 ± 0.0000
+ - Balance: 0.0000 ± 0.0000
+ - Poison F1 Score: 0.0000 ± 0.0000
+ - Before Unlearn F1 Score: 0.8782 ± 0.0000
+ - Unlearn F1 Score: 0.8635 ± 0.0000
+ - Unlearn Acc for Graph Cls: 0.0000 ± 0.0000
+ - Average AUC Score: 0.5981 ± 0.0000
+ - Average Partition Time: 0.0004 ± 0.0000 seconds
+ - Average Training Time: 0.0057 ± 0.0000 seconds
+ - Average Unlearning Time: 0.7669 ± 0.0000 seconds[0m
+2026-01-29 08:23:22.379: [0.00035262]
+2026-01-29 08:23:22.380: [0.76692057]
+
