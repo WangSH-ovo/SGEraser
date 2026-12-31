@@ -618,30 +618,31 @@ class BaseTrainer:
         return acc
 
 
-    def posterior(self):
+    def posterior(self, mask=None):
         """
         Computes the model's posteriors for node-level tasks.
 
-        This method performs a forward pass through the model to compute the posteriors for node classification tasks.
-        It applies softmax to the output, optionally using different model configurations, such as GraphRevoker or SIGN.
-        The result is computed based on the test mask and returned.
+        Args:
+            mask (Tensor, optional): Boolean node mask. Defaults to `test_mask`.
 
         Returns:
-            Tensor: The log-softmax of the posteriors for the test set nodes.
+            Tensor: The log-softmax of the posteriors for the masked nodes.
         """
         self.model.eval()
         self.model = self.model.to(self.device)
         self.data = self.data.to(self.device)
+        if mask is None:
+            mask = self.data.test_mask
+        mask = mask.to(self.data.x.device)
         if self.args["unlearning_methods"] == "GraphRevoker":
             posteriors = self.model(self.data.x, self.data.edge_index)
-            return F.log_softmax(posteriors[self.data.test_mask, :]).detach()
+            return F.log_softmax(posteriors[mask, :], dim=-1).detach()
         else:
             if self.args["base_model"] == "SIGN":
                 posteriors = self.model(self.data.xs)
             else:
-                posteriors = self.model(self.data.x,self.data.edge_index)
-            for _, mask in self.data('test_mask'):
-                posteriors = F.log_softmax(posteriors[mask.cpu()], dim=-1)
+                posteriors = self.model(self.data.x, self.data.edge_index)
+            posteriors = F.log_softmax(posteriors[mask], dim=-1)
 
         return posteriors.detach()
 
@@ -826,34 +827,39 @@ class BaseTrainer:
         logits = torch.concat(logits,dim=0)
         return logits
     
-    def posterior_edge(self):
+    def posterior_edge(self, edge_index=None, neg_edge_index=None):
         """
         Computes the model's posteriors for edge-level tasks.
 
-        This method computes the posteriors for edge classification tasks, using the model to predict edge labels for the 
-        positive and negative test edges. The posteriors are then passed through a sigmoid activation to return probabilities.
+        Args:
+            edge_index (Tensor, optional): Positive edges. Defaults to `test_edge_index`.
+            neg_edge_index (Tensor, optional): Negative edges. Sampled from `edge_index` if omitted.
 
         Returns:
-            Tensor: The posteriors for the test set edges, passed through a sigmoid activation.
+            Tensor: The posteriors for the positive and negative edges.
         """
         self.model.eval()
         self.model = self.model.to(self.device)
         self.data = self.data.to(self.device)
 
-        neg_edge_index = negative_sampling(
-            edge_index=self.data.test_edge_index,num_nodes=self.data.num_nodes,
-            num_neg_samples=self.data.test_edge_index.size(1)
-        )
+        if edge_index is None:
+            edge_index = self.data.test_edge_index
+        edge_index = edge_index.to(self.device)
+        if neg_edge_index is None:
+            neg_edge_index = negative_sampling(
+                edge_index=edge_index, num_nodes=self.data.num_nodes,
+                num_neg_samples=edge_index.size(1)
+            )
+        neg_edge_index = neg_edge_index.to(self.device)
         if self.args["unlearning_methods"] == "GraphRevoker":
-            posteriors = self.model(self.data.x, self.data.test_edge_index)
-            return self.decode(posteriors,pos_edge_index=self.data.test_edge_index,neg_edge_index=neg_edge_index).detach()
+            posteriors = self.model(self.data.x, edge_index)
+            return self.decode(posteriors, pos_edge_index=edge_index, neg_edge_index=neg_edge_index).detach()
         else:
             if self.args["base_model"] == "SIGN":
                 posteriors = self.model(self.data.xs)
             else:
-                posteriors = self.model(self.data.x,self.data.test_edge_index)
-            posteriors = self.decode(posteriors,pos_edge_index=self.data.test_edge_index,neg_edge_index=neg_edge_index).sigmoid()
-            # print(posteriors)
+                posteriors = self.model(self.data.x, edge_index)
+            posteriors = self.decode(posteriors, pos_edge_index=edge_index, neg_edge_index=neg_edge_index).sigmoid()
         return posteriors.detach()
     def get_softlabels(self):
         return F.softmax(self.model(self.data.x,self.data.edge_index),dim=1)

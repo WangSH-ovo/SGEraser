@@ -391,6 +391,7 @@ class sgeraser(Shard_based_pipeline):
         dataset_utils.save_unlearned_data(self.logger,self.train_graph, 'train_graph')
         dataset_utils.save_unlearned_data(self.logger,self.train_data, 'train_data')
         dataset_utils.save_unlearned_data(self.logger,self.shard_data_after_unlearning, 'shard_data')
+        self.unlearned_shard_data = self.shard_data_after_unlearning
 
         # retrain the correponding shard model
         # if not self.args['repartition']:
@@ -496,9 +497,10 @@ class sgeraser(Shard_based_pipeline):
             dataset_utils.save_unlearned_data(self.logger, self.train_graph, 'train_graph')
         if hasattr(self, 'train_data'):
             dataset_utils.save_unlearned_data(self.logger, self.train_data, 'train_data')
-        
+
         dataset_utils.save_unlearned_data(self.logger, self.shard_data_after_unlearning, 'shard_data')
-        
+        self.unlearned_shard_data = self.shard_data_after_unlearning
+
         for shard in self.affected_shard:
             print(f"Retraining affected shard: {shard}")
             suffix = "_unlearned"
@@ -578,6 +580,7 @@ class sgeraser(Shard_based_pipeline):
         dataset_utils.save_unlearned_data(self.logger,self.train_graph, 'train_graph')
         dataset_utils.save_unlearned_data(self.logger,self.train_data, 'train_data')
         dataset_utils.save_unlearned_data(self.logger,self.shard_data_after_unlearning, 'shard_data')
+        self.unlearned_shard_data = self.shard_data_after_unlearning
 
         # retrain the correponding shard model
         # if not self.args['repartition']:
